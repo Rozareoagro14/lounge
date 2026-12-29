@@ -1,0 +1,103 @@
+# Lounge, plugin SDK: ru
+#
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: core\lounge-words\src\lib.rs
+msgid "{first}, {next}"
+msgstr "{first}, {next}"
+
+#: core\lounge-words\src\lib.rs
+msgid "{first} and {last}"
+msgstr "{first} и {last}"
+
+#: core\lounge-words\src\lib.rs
+msgctxt "decimal mark"
+msgid "."
+msgstr "."
+
+#: plugins\sdk\src\lib.rs
+msgid "This plugin can't open that."
+msgstr "Этот плагин не может открыть это."
+
+#: plugins\sdk\src\lib.rs
+msgid "This plugin has nothing more to show here."
+msgstr "Этому плагину больше нечего показывать."
+
+#: plugins\sdk\src\lib.rs
+msgid "This plugin can't answer questions."
+msgstr "Этот плагин не может отвечать на вопросы."
+
+#. {shown} is a web address and {code} a short code. "Refresh now" is the button on the plugin's page on the TV.
+#: plugins\sdk\src\lib.rs
+msgid "Sign in: on your phone open {shown} and enter {code}, then press Refresh now here."
+msgstr "Войдите в систему: на вашем телефоне откройте {shown} и введите {code}, затем нажмите «Обновить» здесь."
+
+#: plugins\sdk\src\lib.rs
+msgid "The request is larger than the 1 MB a plugin may send."
+msgstr "Запрос больше, чем 1 МБ, который может отправить плагин."
+
+#: plugins\sdk\src\lib.rs
+msgid "This needs a newer Lounge than this TV has. Update Lounge, then try again."
+msgstr "Для этого нужен новый Lounge, чем у этого телевизора. Обновление Lounge, затем попробуйте еще раз."
+
+#: plugins\sdk\src\lib.rs
+msgid "The answer is larger than the 8 MB a plugin may read."
+msgstr "Ответ больше, чем 8 МБ, который может прочитать плагин."
+
+#: plugins\sdk\src\lib.rs
+msgid "The plugin reached the most it may fetch in one refresh, so it stopped early. It tries again in a few minutes."
+msgstr "Плагин достиг максимума, который он может получить за одно обновление, поэтому он остановился рано. Он пытается снова через несколько минут."
+
+#: plugins\sdk\src\lib.rs
+msgid "The server at {address} answered with error {status}. Check the address, then try again."
+msgstr "Сервер на {address} ответил с ошибкой {status}. Проверьте адрес, затем попробуйте еще раз."
+
+#: plugins\sdk\src\lib.rs
+msgid "The guide didn't come through, so the TV is showing the last one it had. It tries again in a few minutes."
+msgstr "Гид не прошел, поэтому телевизор показывает последний, который у него был. Он пробует снова через несколько минут."
+
+#: plugins\sdk\src\lib.rs
+msgid "{service} didn't answer at {address}. Check the server, then try again."
+msgstr "{service} не ответил на {address}. Проверь сервер, а потом попробуй еще раз."
+
+#. {address} is a server's address, such as nas:8920. A public authority is one that signs certificates for websites, such as Let's Encrypt.
+#: plugins\sdk\src\lib.rs
+msgid "Lounge couldn't trust the certificate of the server at {address}. Use the server's http:// address, or give it a certificate from a public authority."
+msgstr "Lounge не может доверять сертификату сервера по телефону {address}. Используйте http сервера://адрес или выдайте ему сертификат от государственного органа."
+
+#: plugins\sdk\src\lib.rs
+msgid "{service} at {address} answered with error {status}. Check the server, then try again."
+msgstr "{service} на {address} ответил с ошибкой {status}. Проверьте сервер, затем попробуйте еще раз."
+
+#: plugins\sdk\src\lib.rs
+msgid "The server at {address} didn't answer like an {service} server. Check the server address in the plugin's settings."
+msgstr "Сервер на {address} не отвечал, как сервер на {service}. Проверьте адрес сервера в настройках плагина."
+
+#: plugins\sdk\src\lib.rs
+msgid "The server at {address} didn't answer like a {service} server. Check the server address in the plugin's settings."
+msgstr "Сервер на {address} не отвечал, как сервер на {service}. Проверьте адрес сервера в настройках плагина."
+
+#: plugins\sdk\src\lib.rs
+msgid "{service} at {address} sent a reply this plugin can't read."
+msgstr "{service} на {address} отправлен ответ, который этот плагин не может прочитать."
+
+#: plugins\sdk\src\lib.rs
+msgid "{service} didn't answer. Check the TV's internet connection, then try again."
+msgstr "{service} не ответила. Проверь подключение к интернету телевизора, а потом попробуй еще раз."
+
+#: plugins\sdk\src\lib.rs
+msgid "{service} answered with error {status}. Try again later."
+msgstr "{service} ответил с ошибкой {status}. Попробуйте еще раз позже."
+
+#. {label} names a setting, already translated, such as "server address". Word the sentence so the name can stand as it is, for example after a colon.
+#: plugins\sdk\src\lib.rs
+msgid "Add the {label} in the plugin's settings."
+msgstr "Добавьте {label} в настройки плагина."
+
+#: plugins\sdk\src\pieces.rs
+msgid "The plugin reached the 128 MB it may read in pieces, so it stopped early."
+msgstr "Плагин достиг 128 МБ, который он может читать по частям, поэтому он остановился рано."

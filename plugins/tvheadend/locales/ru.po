@@ -1,0 +1,152 @@
+# Lounge, tvheadend: ru
+#
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src\lib.rs
+msgid "Live channels, the guide and your recordings from a Tvheadend server."
+msgstr "Живые каналы, руководство и ваши записи с сервера Tvheadend."
+
+#: src\lib.rs
+msgid "Recordings on Tvheadend"
+msgstr "Записи на Tvheadend"
+
+#: src\lib.rs
+msgid "Server address"
+msgstr "Адрес сервера"
+
+#: src\lib.rs
+msgid "Like http://192.168.0.10:9981"
+msgstr "Как http://192.168.0.10:9981"
+
+#: src\lib.rs
+msgid "Username"
+msgstr "Имя пользователя"
+
+#: src\lib.rs
+msgid "Leave both empty if the server allows anonymous access."
+msgstr "Оставьте оба пустыми, если сервер позволяет анонимный доступ."
+
+#: src\lib.rs
+msgid "Password"
+msgstr "Пароль"
+
+#: src\lib.rs
+msgid "Persistent auth token"
+msgstr "Постоянный токен auth"
+
+#. Configuration, Users, Access entries and Persistent authentication are names in Tvheadend's own menus.
+#: src\lib.rs
+msgid "Lets the TV play streams without a password. In Tvheadend go to Configuration, Users, Access entries, open your user and turn on Persistent authentication; the token appears there."
+msgstr "Позволяет телевизору воспроизводить потоки без пароля. В Tvheadend заходят на Configuration, Users, Access entries, открывают пользователя и включают Persistent authentication; там появляется токен."
+
+#. a setting and its help. Configuration and Stream are menus in Tvheadend, and pass is a profile's name, kept as it is.
+#: src\lib.rs
+msgid "Stream profile"
+msgstr "Профиль потока"
+
+#. a setting and its help. Configuration and Stream are menus in Tvheadend, and pass is a profile's name, kept as it is.
+#: src\lib.rs
+msgid "A profile from Configuration, Stream. The default, pass, sends the channel as it is."
+msgstr "Профиль от Configuration, Stream. По умолчанию, проход, отправляет канал как есть."
+
+#: src\lib.rs
+msgid "Only channels tagged"
+msgstr "Только каналы помечены"
+
+#: src\lib.rs
+msgid "A channel tag name such as TV. Empty means every enabled channel."
+msgstr "Название канала, например, ТВ. Пустота означает каждый включенный канал."
+
+#. a setting that takes a number, and its help, which says which recordings are kept.
+#: src\lib.rs
+msgid "Recordings to show"
+msgstr "Записи, чтобы показать"
+
+#. a setting that takes a number, and its help, which says which recordings are kept.
+#: src\lib.rs
+msgid "The newest ones."
+msgstr "Самые новые."
+
+#: src\lib.rs
+msgid "Tvheadend has no enabled channels. Map some services to channels in Tvheadend first."
+msgstr "У Tvheadend нет включенных каналов. Сначала сопоставьте некоторые службы с каналами в Tvheadend."
+
+#. shown on the plugin's page. The persistent auth token is one of this plugin's settings; name it as its label does.
+#: src\lib.rs
+msgid "Without a persistent auth token, Tvheadend may refuse the streams and pictures the TV asks for. Add the token in the plugin's settings."
+msgstr "Без постоянного токена auth Tvheadend может отказаться от потоков и изображений, которые запрашивает телевизор. Добавьте токен в настройки плагина."
+
+#. {algorithm} is a technical name as the server sent it, such as SHA-256.
+#: src\lib.rs
+msgid "Tvheadend asks for Digest sign-in with {algorithm}, which the plugin cannot answer. In Tvheadend's general settings, set the digest hash type to MD5."
+msgstr "Tvheadend запрашивает вход в Digest с {algorithm}, на что плагин не может ответить. В общих настройках Tvheadend установите тип хеш-кода дайджеста на MD5."
+
+#. names the setting inside "Add the {label} in the plugin's settings."
+#: src\lib.rs
+msgid "server address"
+msgstr "адрес сервера"
+
+#: src\lib.rs
+msgid "Tvheadend refused this user. Check that its access entry allows the web interface."
+msgstr "Tvheadend отказал этому пользователю. Проверьте, что его доступ позволяет веб-интерфейс."
+
+#: src\lib.rs
+msgid "Tvheadend wants a username and password. Enter them in the plugin's settings."
+msgstr "Tvheadend хочет имя пользователя и пароль. Введите их в настройках плагина."
+
+#: src\lib.rs
+msgid "Tvheadend refused the request without saying how to sign in. In Tvheadend's general settings, check the authentication type."
+msgstr "Tvheadend отклонил запрос, не сказав, как войти. В общих настройках Tvheadend проверьте тип аутентификации."
+
+#: src\lib.rs
+msgid "Tvheadend rejected the username or password. Check them in the plugin's settings."
+msgstr "Tvheadend отклонил имя пользователя или пароль. Проверьте их в настройках плагина."
+
+#: src\lib.rs
+msgid "Tvheadend has no channel tag called \"{name}\". Check the tag's name in the plugin's settings."
+msgstr "Tvheadend не имеет метки канала под названием «{name}». Проверьте имя метки в настройках плагина."
+
+#. {when} is a phrase such as "On now" or "Starts in 20 minutes", and {channel} is a channel's name.
+#: src\lib.rs
+msgid "{when}, {channel}"
+msgstr "{when}, {channel}"
+
+#. a search result for a programme still to come. {when} is a phrase such as "Starts in 20 minutes", and {channel} is a channel's name. The last sentence says what a press on the result does: it plays that channel at once, with whatever is on it now.
+#: src\lib.rs
+msgid "{when}, {channel}. Opens the channel now."
+msgstr "{when}, {channel}. Сейчас открывается канал."
+
+#. a search result for a programme still to come. {when} is a phrase such as "Starts in 20 minutes". The last sentence says what a press on the result does: it plays the channel at once, with whatever is on it now.
+#: src\lib.rs
+msgid "{when}. Opens the channel now."
+msgstr "{when}.Открывает канал."
+
+#. said of a programme that is being broadcast at this moment.
+#: src\lib.rs
+msgid "On now"
+msgstr "Сейчас в эфире"
+
+#: src\lib.rs
+msgid "Starts in {n} minute"
+msgid_plural "Starts in {n} minutes"
+msgstr[0] "Начало через {n} мин"
+msgstr[1] "Начало через {n} мин"
+msgstr[2] "Начало через {n} мин"
+
+#: src\lib.rs
+msgid "Starts in {n} hour"
+msgid_plural "Starts in {n} hours"
+msgstr[0] "Начало через {n} ч"
+msgstr[1] "Начало через {n} ч"
+msgstr[2] "Начало через {n} ч"
+
+#: src\lib.rs
+msgid "Starts in {n} day"
+msgid_plural "Starts in {n} days"
+msgstr[0] "Начало через {n} день"
+msgstr[1] "Начало через {n} дня"
+msgstr[2] "Начало через {n} дней"

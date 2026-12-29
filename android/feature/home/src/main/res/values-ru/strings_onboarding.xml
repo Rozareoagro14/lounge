@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_start">Начать</string>
+    <string name="onboarding_skip">Пропустить</string>
+    <string name="onboarding_look_title">Добро пожаловать в Lounge</string>
+    <string name="onboarding_look_body">На главном экране — то, что вы смотрите. Выберите оформление. Его всегда можно изменить.</string>
+    <string name="onboarding_look_controller">На геймпаде A — выбрать, B — назад, Y — меню плитки, Start — поиск, Select — настройки.</string>
+    <string name="onboarding_access_title">К чему дать доступ Lounge?</string>
+    <string name="onboarding_access_body">Каждое разрешение добавляет возможности главному экрану. Данные остаются на ТВ. От любого разрешения можно отказаться.</string>
+    <string name="onboarding_access_power">Эти разрешения можно выдать и на следующем шаге в расширенной настройке.</string>
+    <string name="onboarding_power_title">Сделать Lounge главным экраном</string>
+    <string name="onboarding_power_body_done">Готово. Кнопка «Домой» открывает Lounge. Расширенная настройка позволяет выдать предыдущие разрешения, включать ТВ и менять вход.</string>
+    <string name="onboarding_power_body">В Google TV нет такого пункта. Расширенная настройка использует отладку по USB. При запросе отметьте «Всегда разрешать» и выберите «Разрешить».</string>
+    <string name="onboarding_power_connect">Подключить расширенную настройку</string>
+    <string name="onboarding_power_connected">Подключено</string>
+    <string name="onboarding_power_waiting">Ждём разрешения…</string>
+    <string name="onboarding_power_debugging_first">Сначала включите отладку по USB</string>
+    <string name="onboarding_power_by_usb_debugging">Отладка по USB</string>
+    <string name="onboarding_power_look_at_prompt">Проверьте запрос на экране</string>
+    <string name="onboarding_power_open_developer_options">Открыть настройки разработчика</string>
+    <string name="onboarding_power_connecting">Подключение…</string>
+    <string name="onboarding_power_asks_once">Телевизор спросит один раз</string>
+    <string name="onboarding_home_title">Сделать Lounge главным экраном</string>
+    <string name="onboarding_home_done">Готово</string>
+    <string name="onboarding_home_working">Выполняется…</string>
+    <string name="onboarding_home_failed">Не удалось</string>
+    <string name="onboarding_home_do">Выполнить</string>
+    <string name="onboarding_home_other_ways">Другие способы</string>
+    <string name="onboarding_home_without_debugging">Кнопка «Домой» может открывать Lounge и без отладки по USB.</string>
+    <plurals name="onboarding_power_homes_off">
+        <item quantity="one">У штатного главного экрана приоритет. Lounge также отключит %1$s без удаления. Верните прежние настройки в разделе «Расширенная настройка» до удаления Lounge.</item>
+        <item quantity="few">У штатного главного экрана приоритет. Lounge также отключит %1$s без удаления. Верните прежние настройки в разделе «Расширенная настройка» до удаления Lounge.</item>
+        <item quantity="many">У штатного главного экрана приоритет. Lounge также отключит %1$s без удаления. Верните прежние настройки в разделе «Расширенная настройка» до удаления Lounge.</item>
+        <item quantity="other">У штатного главного экрана приоритет. Lounge также отключит %1$s без удаления. Верните прежние настройки в разделе «Расширенная настройка» до удаления Lounge.</item>
+    </plurals>
+    <string name="onboarding_power_homes_and">%1$s и %2$s</string>
+    <string name="onboarding_power_home_stays">Штатный экран остаётся установленным. Трансляция, кнопка настроек и телепрограмма сохранятся. Отменить можно в расширенной настройке.</string>
+    <string name="onboarding_phone_title">Подключите телефон</string>
+    <string name="onboarding_phone_body_on">Отсканируйте код камерой телефона. Используйте телефон как пульт и клавиатуру, меняйте порядок рядов и устанавливайте плагины.</string>
+    <string name="onboarding_phone_body_off">Включите «Телефон как пульт» и отсканируйте код. Телефон станет пультом и клавиатурой. С него можно менять ряды и устанавливать плагины.</string>
+    <string name="onboarding_phone_footnote">Данные остаются в домашней сети. Удалить сопряжение можно в разделе «Телефон как пульт».</string>
+    <string name="onboarding_phone_qr">Код сопряжения</string>
+    <string name="onboarding_phone_type_code">Или введите этот код</string>
+    <string name="onboarding_phone_at">на %1$s</string>
+    <string name="onboarding_done_title">Всё готово</string>
+    <string name="onboarding_done_body">Кнопка «Домой» возвращает на витрину. Удерживайте ОК для меню плитки. Основные настройки доступны на ТВ, остальные — на телефоне.</string>
+    <string name="onboarding_done_body_apps">Откройте Lounge в списке приложений, чтобы вернуться на витрину. Кнопку «Домой» можно настроить в разделе «Главный экран по умолчанию». Удерживайте ОК для меню плитки. Дополнительные настройки доступны на телефоне.</string>
+    <string name="onboarding_done_reach">Вверх с витрины — поиск и настройки.</string>
+    <string name="onboarding_done_reach_controls">Вверх с витрины — поиск, управление ТВ и настройки.</string>
+    <string name="onboarding_done_reach_guide">Вверх с витрины — поиск, телепрограмма и настройки.</string>
+    <string name="onboarding_done_reach_guide_controls">Вверх с витрины — поиск, телепрограмма, управление ТВ и настройки.</string>
+    <string name="onboarding_done_back">«Назад» поднимает на уровень выше, а из рядов возвращает на витрину.</string>
+    <string name="onboarding_done_plugins">Подключите медиасервер, телеканалы и домашнее освещение в разделе «Плагины».</string>
+</resources>

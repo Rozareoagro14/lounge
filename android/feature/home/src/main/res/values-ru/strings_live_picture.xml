@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="live_picture_resting">Пауза. ОК — продолжить.</string>
+    <string name="live_picture_stopped">Сигнал пропал. Восстанавливаем изображение.</string>
+    <string name="live_picture_not_arriving">Ждём изображение. Пробуем снова.</string>
+    <string name="live_picture_waiting">Подождите</string>
+</resources>

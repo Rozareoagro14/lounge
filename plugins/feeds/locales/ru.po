@@ -1,0 +1,129 @@
+# Lounge, feeds: ru
+#
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src\lib.rs
+msgid "News feeds"
+msgstr "Новостные ленты"
+
+#: src\lib.rs
+msgid "The latest headlines from the RSS, Atom and JSON feeds you name, each with its picture and a summary to read."
+msgstr "Последние заголовки RSS, Atom и JSON дают вам имя, каждый со своей картинкой и резюме для чтения."
+
+#: src\lib.rs
+msgid "Headlines from your feeds"
+msgstr "Заголовки из ваших кормов"
+
+#: src\lib.rs
+msgid "Feed addresses"
+msgstr "Адреса лент"
+
+#: src\lib.rs
+msgid "The addresses of RSS, Atom or JSON feeds, with a space between them. A site's own address works too where the site names its feed."
+msgstr "Адреса каналов RSS, Atom или JSON с пространством между ними. Собственный адрес сайта также работает там, где сайт называет свой канал."
+
+#: src\lib.rs
+msgid "Rows"
+msgstr "Ряды"
+
+#. each option is at most 32 characters.
+#: src\lib.rs
+msgid "One row of headlines"
+msgstr "Один ряд заголовков"
+
+#. each option is at most 32 characters.
+#: src\lib.rs
+msgid "A row for each feed"
+msgstr "Строка для каждого корма"
+
+#: src\lib.rs
+msgid "Open articles in a browser"
+msgstr "Открытые статьи в браузере"
+
+#: src\lib.rs
+msgid "For a TV with a web browser installed. Each article then has a row that opens its page."
+msgstr "Для телевизора с установленным веб-браузером каждая статья затем имеет строку, которая открывает ее страницу."
+
+#. names the setting inside "Add the {label} in the plugin's settings."
+#: src\lib.rs
+msgid "feed address"
+msgstr "адрес ленты"
+
+#. {most} is always 12.
+#: src\lib.rs
+msgid "Only the first {most} feed addresses are read. The rest are left out."
+msgstr "Прочитаны только первые {most} адреса подачи, остальные остались в стороне."
+
+#: src\lib.rs
+msgid "Headline"
+msgstr "Заголовок"
+
+#: src\lib.rs
+msgid "Summary"
+msgstr "Кратко"
+
+#: src\lib.rs
+msgid "Open the article"
+msgstr "Открыть статью"
+
+#: src\lib.rs
+msgid "That headline has left the feed."
+msgstr "Этот заголовок покинул ленту."
+
+#: src\lib.rs
+msgid "One of the feed addresses is not a web address. A feed's address opens with https://."
+msgstr "Один из адресов корма не является веб-адресом. Адрес корма открывается с https://."
+
+#: src\lib.rs
+msgid "{host} gave no feed at that address. Use the address of the site's RSS or Atom feed."
+msgstr "{host} не давала корма по этому адресу. Используйте адрес RSS сайта или корма Atom."
+
+#: src\lib.rs
+msgid "The feed at {host} is larger than a plugin may read, even by its start alone."
+msgstr "Корм на {host} больше, чем может прочитать плагин, даже если он только начинается."
+
+#: src\lib.rs
+msgid "{host} passes the TV on to an address this plugin may not open. Use the address of the feed itself."
+msgstr "{host} передает телевизор на адрес, который этот плагин может не открыть. Используйте адрес самой ленты."
+
+#: src\lib.rs
+msgid "{host} would not give its feed to the TV. Some sites give theirs only to a web browser."
+msgstr "{host} не будет давать свою ленту телевизору. Некоторые сайты отдают свою только веб-браузеру."
+
+#: src\lib.rs
+msgid "{host} no longer gives a feed at that address. Check the address in the plugin's settings."
+msgstr "{host} больше не выдает фид по этому адресу. Проверьте адрес в настройках плагина."
+
+#. under a headline: the feed it is from and how long ago, as in "ABC News, 2 hours ago".
+#: src\lib.rs
+msgid "{source}, {age}"
+msgstr "{source}, {age}"
+
+#: src\lib.rs
+msgid "just now"
+msgstr "только что"
+
+#: src\lib.rs
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] "{n} мин назад"
+msgstr[1] "{n} мин назад"
+msgstr[2] "{n} мин назад"
+
+#: src\lib.rs
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] "{n} ч назад"
+msgstr[1] "{n} ч назад"
+msgstr[2] "{n} ч назад"
+
+#: src\lib.rs
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} дн. назад"
+msgstr[1] "{n} дн. назад"
+msgstr[2] "{n} дн. назад"

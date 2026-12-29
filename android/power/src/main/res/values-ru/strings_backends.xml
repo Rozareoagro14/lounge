@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backends_took_too_long">Время ожидания ответа телевизора истекло. Попробуйте снова.</string>
+    <string name="backends_unreachable">Отладка по USB недоступна. Проверьте, включена ли она в разделе «Для разработчиков», и повторите попытку.</string>
+    <string name="backends_dropped">Соединение с отладкой по USB потеряно. Повторите попытку.</string>
+    <string name="backends_tls">Расширенная настройка не поддерживает код беспроводной отладки, который требует ТВ. Включите отладку по USB в разделе «Для разработчиков».</string>
+    <string name="backends_not_this_tv">Ответила другая служба вместо службы отладки ТВ. Lounge отменил подключение. Перезагрузите телевизор и повторите попытку.</string>
+    <string name="backends_key_not_approved">Телевизор отозвал разрешение Lounge. В разделе «Расширенная настройка» выберите «Подключить».</string>
+    <string name="backends_shizuku_not_allowed">Откройте Shizuku, разрешите доступ Lounge и повторите попытку.</string>
+    <string name="backends_shizuku_not_running">Не удалось выполнить команду. Убедитесь, что Shizuku запущен.</string>
+    <string name="power_setup_kids_hold_title">Блокировать другие приложения в детском режиме</string>
+    <string name="power_setup_kids_release_title">Разблокировать приложения после детского режима</string>
+    <string name="power_setup_force_stop_title">Остановить %1$s принудительно</string>
+    <string name="power_setup_kids_close_title">Закрывать приложения по истечении времени в детском режиме</string>
+    <string name="power_setup_kids_awake_title">Проверять, используется ли телевизор в детском режиме</string>
+    <string name="power_setup_saver_start_title">Запустить заставку</string>
+    <string name="power_setup_saver_end_title">Остановить заставку</string>
+</resources>

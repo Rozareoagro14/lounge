@@ -1,0 +1,89 @@
+# Lounge, twitch: ru
+#
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src\lib.rs
+msgid "The channels you follow that are live now, in Live now and the guide, opening in the Twitch app."
+msgstr "Каналы, по которым вы следуете, находятся в прямом эфире, в режиме Live now и в руководстве, открывающемся в приложении Twitch."
+
+#: src\lib.rs
+msgid "Client ID"
+msgstr "Идентификатор клиента"
+
+#. "Other" and "Public" are choices on Twitch's developer console.
+#: src\lib.rs
+msgid "At dev.twitch.tv/console register an application (category Other, type Public, redirect http://localhost) and copy its Client ID."
+msgstr "На сайте dev.twitch.tv/console регистрируют заявку (категория Другое, тип Публичное, перенаправление http://localhost) и копирование его Клиентского идентификатора)."
+
+#: src\lib.rs
+msgid "Twitch app"
+msgstr "Приложение Twitch"
+
+#: src\lib.rs
+msgid "The package that opens streams."
+msgstr "Пакет, который открывает потоки."
+
+#: src\lib.rs
+msgid "Could not renew the Twitch sign-in. It tries again on the next refresh."
+msgstr "Не удалось обновить вход Twitch, он снова пробует следующее обновление."
+
+#. names the setting inside "Add the {label} in the plugin's settings."
+#: src\lib.rs
+msgid "client ID"
+msgstr "идентификатор клиента"
+
+#. "Refresh now" is the button on the plugin's page on the TV.
+#: src\lib.rs
+msgid "Twitch no longer accepts this sign-in; it is renewed on the next refresh, or press Refresh now."
+msgstr "Twitch больше не принимает этот вход; он обновляется на следующем обновлении или нажмите «Обновить»."
+
+#: src\lib.rs
+msgid "Twitch did not say who is signed in. It tries again on the next refresh."
+msgstr "Twitch не сказал, кто зарегистрируется. Он снова пробует следующее обновление."
+
+#. "Refresh now" is the button on the plugin's page on the TV.
+#: src\lib.rs
+msgid "The sign-in was declined on twitch.tv. Press Refresh now for a new code."
+msgstr "На сайте twitch.tv. Press Refresh было отказано в регистрации нового кода."
+
+#: src\lib.rs
+msgid "Twitch does not know this Client ID. Check it against your application at dev.twitch.tv/console."
+msgstr "Twitch не знает этого идентификатора клиента. Проверьте его на соответствие вашей заявке на сайте dev.twitch.tv/console."
+
+#: src\lib.rs
+msgid "Nobody watching yet"
+msgstr "Никто пока не смотрит"
+
+#: src\lib.rs
+msgid "{n} watching"
+msgid_plural "{n} watching"
+msgstr[0] "Зрителей: {n}"
+msgstr[1] "Зрителей: {n}"
+msgstr[2] "Зрителей: {n}"
+
+#. {thousands} is a count of viewers in thousands, such as 2.7.
+#: src\lib.rs
+msgid "{thousands}k watching"
+msgstr "{thousands} k смотреть"
+
+#. {game} is the name of the game being streamed.
+#: src\lib.rs
+msgid "{game}, nobody watching yet"
+msgstr "{game}, пока никто не смотрит"
+
+#. {game} is the name of the game being streamed.
+#: src\lib.rs
+msgid "{game}, {n} watching"
+msgid_plural "{game}, {n} watching"
+msgstr[0] "{game}, зрителей: {n}"
+msgstr[1] "{game}, зрителей: {n}"
+msgstr[2] "{game}, зрителей: {n}"
+
+#. {game} is the name of the game being streamed and {thousands} a count of viewers in thousands, such as 2.7.
+#: src\lib.rs
+msgid "{game}, {thousands}k watching"
+msgstr "{game}, {thousands} к просмотру"

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="update_manager_next_later">Lounge повторит попытку позже.</string>
+    <string name="update_manager_next_when_asked">Повторите попытку, когда будете готовы.</string>
+    <string name="update_manager_next_release">Lounge дождётся следующего выпуска.</string>
+    <string name="update_manager_install_unfinished">Установка не завершена.</string>
+    <string name="update_manager_install_not_started">Android не удалось запустить установку.</string>
+    <string name="update_manager_install_failed">Android не удалось установить обновление.</string>
+    <string name="update_manager_rate_limited">GitHub ограничил частоту проверок из этой сети.</string>
+    <string name="update_manager_unexpected_answer">Неожиданный ответ GitHub.</string>
+    <string name="update_manager_not_sent">GitHub не отправил обновление.</string>
+    <string name="update_manager_too_large">Размер файла превысил заявленный. Загрузка остановлена.</string>
+    <string name="update_manager_checksum_mismatch">Контрольная сумма не совпала. Файл удалён.</string>
+    <string name="update_manager_changed">После проверки файл изменился. Обновление удалено.</string>
+    <string name="update_manager_not_stored">Не удалось сохранить обновление. Освободите место на телевизоре.</string>
+    <string name="update_manager_not_staged">В расширенной настройке нет доступа к файлу обновления на телевизоре.</string>
+    <string name="update_manager_unreachable">GitHub недоступен. Проверьте подключение ТВ к интернету.</string>
+    <string name="update_manager_timed_out">Время ожидания ответа GitHub истекло.</string>
+    <string name="update_manager_not_secure">Не удалось установить защищённое соединение с GitHub. Проверьте дату и время на ТВ.</string>
+    <string name="update_manager_dropped">Соединение с GitHub потеряно.</string>
+    <string name="update_manager_did_not_go_through">Обновление не установлено.</string>
+    <string name="update_manager_power_setup_failed">Расширенная настройка не смогла установить обновление. Повторите попытку или разрешите Lounge устанавливать приложения.</string>
+    <string name="update_manager_no_checksum">У выпуска нет контрольной суммы. Lounge не установит непроверенный файл.</string>
+    <string name="update_manager_unreadable">Android не распознаёт файл приложения. Ждём следующего выпуска.</string>
+    <string name="update_manager_not_lounge">Это обновление другого приложения. Ждём следующего выпуска.</string>
+    <string name="update_manager_other_signer">Подпись обновления отличается от установленной версии Lounge. Ждём следующего выпуска.</string>
+    <string name="update_manager_gave_up">Установить Lounge %1$s не удалось. Ждём следующего выпуска.</string>
+    <string name="update_manager_install_cancelled">Установка отменена. Выберите «Повторить» для установки.</string>
+    <string name="update_manager_install_blocked">Android заблокировал установку. Повторите попытку или подключите расширенную настройку.</string>
+    <string name="update_manager_install_no_space">Недостаточно места. Освободите память на телевизоре и повторите попытку.</string>
+    <string name="update_manager_install_incompatible">Версия несовместима с телевизором. Ждём следующего выпуска.</string>
+    <string name="update_manager_install_refused">Android не разрешил установить обновление на этот ТВ. Ждём следующего выпуска.</string>
+    <string name="update_manager_install_hint">Найдите Lounge в списке Android, включите и нажмите «Назад».</string>
+    <string name="update_manager_no_install_screen">Откройте настройки ТВ: «Приложения» → «Специальный доступ» → «Установка неизвестных приложений» или подключите расширенную настройку.</string>
+</resources>

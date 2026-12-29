@@ -41,7 +41,7 @@ android {
             signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
         }
         debug {
-            applicationIdSuffix = ".debug"
+            applicationIdSuffix = ".ru"
         }
         // Release without R8, for capturing the baseline profile (tools/baseline-profile.sh).
         create("profile") {
@@ -56,7 +56,7 @@ android {
 
     buildFeatures { compose = true }
     // The languages Lounge is written in; libraries' text in any other is left out.
-    androidResources { localeFilters += listOf("en", "cs", "de", "es", "fil", "fr", "hu", "in", "it", "nl", "pl", "pt", "pt-rPT", "ro", "tr") }
+    androidResources { localeFilters += listOf("en", "cs", "de", "es", "fil", "fr", "hu", "in", "it", "nl", "pl", "pt", "pt-rPT", "ro", "ru", "tr") }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

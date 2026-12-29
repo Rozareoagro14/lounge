@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_starting">Подождите…</string>
+    <string name="voice_listening">Слушаю…</string>
+    <string name="voice_hint">Скажите, что найти</string>
+    <string name="voice_not_heard">Не удалось распознать речь</string>
+    <string name="voice_not_heard_hint">Повторите чуть ближе к микрофону.</string>
+    <string name="voice_failed">Микрофон недоступен</string>
+    <string name="voice_failed_hint">Попробуйте снова или введите текст с пульта.</string>
+    <string name="voice_ask_title">Разрешить Lounge слушать?</string>
+    <string name="voice_ask_body">Нужен доступ к микрофону. Служба распознавания речи на ТВ может передать запись своему разработчику. Lounge сохраняет только текст.</string>
+    <string name="voice_ask_allow">Разрешить доступ к микрофону</string>
+    <string name="voice_ask_tv">Использовать системный экран</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_platform_not_in_front">Сначала откройте Lounge на телевизоре и повторите попытку.</string>
+    <string name="android_platform_opened_from_behind">Запуск из другого приложения доступен, только если Lounge выбран главным экраном. Откройте Lounge и повторите попытку.</string>
+    <string name="android_platform_still_starting">Lounge ещё запускается. Попробуйте чуть позже.</string>
+    <string name="android_platform_unknown_key">Неизвестная кнопка. Обновите Lounge на телевизоре и повторите попытку.</string>
+    <string name="android_platform_keys_need_power_setup">Открыто другое приложение. Выполните расширенную настройку на ТВ, чтобы управлять им с телефона.</string>
+    <string name="android_platform_busy">Телевизор обрабатывает предыдущие нажатия. Подождите немного.</string>
+    <string name="android_platform_typing_needs_lounge">Ввод с телефона работает только в Lounge. Нажмите «Домой» и повторите попытку.</string>
+    <string name="android_platform_no_field">Сначала откройте поиск или поле ввода в Lounge.</string>
+    <string name="android_platform_settings_not_saved">Настройки не сохранены. Проверьте свободное место на телевизоре и повторите попытку.</string>
+    <string name="android_platform_link_unknown">Lounge не поддерживает такие ссылки</string>
+    <string name="android_platform_link_refused">Lounge не открывает эту ссылку</string>
+    <string name="android_platform_needs_notification_access">Для раздела «Сейчас играет» нужен доступ к уведомлениям</string>
+    <string name="android_platform_not_playing">Сейчас приложение ничего не воспроизводит</string>
+    <string name="android_platform_no_player">Нет проигрывателя для этого потока. Установите VLC или другой плеер.</string>
+    <string name="android_platform_no_video_player">Нет видеоплеера для этого потока. Установите VLC или другой плеер.</string>
+    <string name="android_platform_lite_on">Облегчённый режим можно отключить в настройках оформления</string>
+</resources>

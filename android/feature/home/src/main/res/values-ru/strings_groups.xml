@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="groups_title">Группы приложений</string>
+    <string name="groups_subtitle">Объединяйте приложения в ряды и давайте им названия.</string>
+    <string name="groups_subtitle_app">ОК — добавить %1$s в группу или убрать из неё.</string>
+    <string name="groups_none">Пока нет групп. Введите название ниже, чтобы создать группу.</string>
+    <string name="groups_new_label">Новая группа</string>
+    <string name="groups_new_hint">Например, «Детям» или «Спорт»</string>
+    <string name="groups_added">Добавлено</string>
+    <string name="groups_not_added">Не добавлено</string>
+    <string name="groups_no_apps">Пока нет приложений</string>
+    <plurals name="groups_apps">
+        <item quantity="one">%1$d приложение</item>
+        <item quantity="few">%1$d приложения</item>
+        <item quantity="many">%1$d приложений</item>
+        <item quantity="other">%1$d приложений</item>
+    </plurals>
+    <string name="groups_footnote">Группа с приложениями появляется отдельным рядом. Переместить или скрыть его можно в разделе «Ряды».</string>
+    <string name="group_subtitle">Ряд приложений на главном экране.</string>
+    <string name="group_name_label">Название</string>
+    <string name="group_apps_heading">Приложения</string>
+    <string name="group_delete">Удалить группу</string>
+    <string name="group_delete_confirm">Да, удалить группу</string>
+    <string name="group_delete_subtitle">Приложения останутся на телевизоре</string>
+</resources>

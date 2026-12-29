@@ -144,7 +144,7 @@ class UpdateManager(
 ) {
     private val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
     private val _state = MutableStateFlow<UpdateState>(UpdateState.Idle(0L))
-    private val _mode = MutableStateFlow(UpdateMode.Install)
+    private val _mode = MutableStateFlow(UpdateMode.Off)
     /** When the mode was last chosen, since the TV started. */
     @Volatile private var modeChosenAt = Long.MIN_VALUE / 2
     private val _confirmRequests = MutableSharedFlow<Intent>(extraBufferCapacity = 1)
@@ -203,6 +203,7 @@ class UpdateManager(
     }
 
     fun setMode(mode: UpdateMode) {
+        if (context.packageName == "tv.lounge.launcher.ru") return
         // An update that waited while Lounge was not to install it waits its day from now.
         prefs.edit().putString(KEY_MODE, mode.name).remove(KEY_WAITING_FROM).apply()
         modeChosenAt = SystemClock.elapsedRealtime()
@@ -346,6 +347,7 @@ class UpdateManager(
      * however lately the last look was.
      */
     fun start(scope: CoroutineScope, lookNow: Boolean = false) {
+        if (context.packageName == "tv.lounge.launcher.ru") return
         current = this
         workScope = scope
         if (loop != null) return
@@ -481,11 +483,13 @@ class UpdateManager(
 
     /** Looks for a newer release from a press in the UI. */
     fun checkNow() {
+        if (context.packageName == "tv.lounge.launcher.ru") return
         asked.launch { check() }
     }
 
     /** Looks for a newer release right now, and goes on to get it where Lounge installs them by itself. */
     suspend fun check(): UpdateState = withContext(Dispatchers.IO) {
+        if (context.packageName == "tv.lounge.launcher.ru") return@withContext UpdateState.Idle(0L)
         val found = work.withLock { checkLocked(quiet = false) }
         if (_mode.value != UpdateMode.Install) return@withContext found
         when (found) {
@@ -535,6 +539,7 @@ class UpdateManager(
 
     /** Fetches and verifies the APK; the state ends at [UpdateState.Ready] or [UpdateState.Failed]. */
     suspend fun download(release: Release): UpdateState = withContext(Dispatchers.IO) {
+        if (context.packageName == "tv.lounge.launcher.ru") return@withContext UpdateState.Idle(0L)
         work.withLock {
             readyIfDownloaded(release)?.let { _state.value = it; return@withLock it }
             _state.value = UpdateState.Downloading(release, 0f)
@@ -564,6 +569,7 @@ class UpdateManager(
      * like the installed copy.
      */
     suspend fun install(interactive: Boolean): UpdateState = withContext(Dispatchers.IO) {
+        if (context.packageName == "tv.lounge.launcher.ru") return@withContext UpdateState.Idle(0L)
         work.withLock { installLocked(interactive) }
     }
 

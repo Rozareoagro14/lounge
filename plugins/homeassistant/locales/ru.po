@@ -1,0 +1,2083 @@
+# Lounge, homeassistant: ru
+#
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src\home.rs
+msgid "Lights off"
+msgstr "Свет выключен"
+
+#: src\home.rs src\tiles.rs
+msgid "{n} light on"
+msgid_plural "{n} lights on"
+msgstr[0] "Горит: {n} лампа"
+msgstr[1] "Горит: {n} лампы"
+msgstr[2] "Горит: {n} ламп"
+
+#. {lights} says how many lights are on, as in "2 lights on", and {temperature} how warm the room is, as in 21°.
+#: src\home.rs
+msgid "{lights}, {temperature}"
+msgstr "{lights}, {temperature}"
+
+#: src\home.rs src\tiles.rs
+msgid "{n} device"
+msgid_plural "{n} devices"
+msgstr[0] "{n} устройство"
+msgstr[1] "{n} устройства"
+msgstr[2] "{n} устройств"
+
+#: src\lib.rs
+msgid "Home Assistant didn't accept the access token. Check it in the plugin's settings, or make a new one."
+msgstr "Home Assistant не принял токен доступа. Проверьте его в настройках плагина или сделайте новый."
+
+#: src\lib.rs
+msgid "Home Assistant no longer accepts this TV's sign-in. Refresh the plugin to sign in again."
+msgstr "Home Assistant больше не принимает вход в систему этого телевизора. Обновите плагин, чтобы войти снова."
+
+#: src\lib.rs
+msgid "Sign in to Home Assistant on your phone: scan the code on the plugin's page, or tap the link in the phone companion."
+msgstr "Войдите в Home Assistant на своем телефоне: сканируйте код на странице плагина или нажмите ссылку в телефонном компаньоне."
+
+#: src\lib.rs
+msgid "Sign in there as you do in Home Assistant. This TV carries on by itself."
+msgstr "Зарегистрируйтесь там, как в Home Assistant. Этот телевизор работает сам по себе."
+
+#: src\lib.rs
+msgid "To sign in on your phone, turn on Phone companion in Lounge's settings. Or paste an access token in this plugin's settings."
+msgstr "Чтобы войти в свой телефон, включите компаньона по телефону в настройках Lounge или вставьте маркер доступа в настройки этого плагина."
+
+#: src\lib.rs
+msgid "Home Assistant has blocked this TV after too many refused sign-ins. Remove the TV's address from ip_bans.yaml there, then restart Home Assistant."
+msgstr "Home Assistant заблокировала этот телевизор после того, как слишком много отказали в входе. Удалите оттуда адрес телевизора с ip_bans.yaml, а затем перезапустите Home Assistant."
+
+#: src\lib.rs
+msgid "Home Assistant doesn't let this TV's user sign in. Check there, under Settings, People, that the user is active and may sign in from this TV's network, then sign in again on your phone."
+msgstr "Home Assistant не позволяет пользователю этого телевизора войти. Проверьте там, в разделе Настройки, Люди, что пользователь активен и может войти из сети этого телевизора, а затем снова войти на свой телефон."
+
+#: src\lib.rs
+msgid "Home Assistant doesn't let this TV's user sign in. Check the user there, under Settings, People, then turn on Phone companion in Lounge's settings and sign in again on your phone."
+msgstr "Home Assistant не позволяет пользователю этого телевизора войти. Проверьте пользователя там, в разделе Настройки, Люди, затем включите спутника телефона в настройках Lounge и снова войдите на свой телефон."
+
+#: src\lib.rs
+msgid "Home Assistant lets this access token read the home but not control it. Use an administrator's token in the plugin's settings."
+msgstr "Home Assistant позволяет этому токену доступа читать дом, но не управлять им. Используйте токен администратора в настройках плагина."
+
+#: src\lib.rs
+msgid "Home Assistant's list of devices is larger than the 8 MB a plugin may read at once. Connect as an administrator and this plugin reads it in parts."
+msgstr "Список устройств Home Assistant больше, чем 8 МБ, который плагин может читать сразу.Подключитесь как администратор, и этот плагин читает его по частям."
+
+#: src\lib.rs
+msgid "Home Assistant has more lights, switches and other devices than this plugin can hold, so it can't show a home that large yet."
+msgstr "Home Assistant имеет больше света, переключателей и других устройств, чем этот плагин, поэтому он не может показать дом, который большой."
+
+#: src\lib.rs
+msgid "Home Assistant has too many devices in its areas to say which carry a label. Clear the label in the plugin's settings to see the home without rooms."
+msgstr "Home Assistant имеет слишком много устройств в своих областях, чтобы сказать, какие из них несут этикетку. Очистите этикетку в настройках плагина, чтобы увидеть дом без комнат."
+
+#: src\lib.rs
+msgid "Labels need Home Assistant 2024.4 or newer. Clear the label in the plugin's settings, or update Home Assistant."
+msgstr "Ярлыки нужно Home Assistant 2024.4 или новее. Очистите этикетку в настройках плагина, или обновите Home Assistant."
+
+#: src\lib.rs
+msgid "Home Assistant lets only an administrator's access token read labels. Clear the label in the plugin's settings, or use an administrator's token."
+msgstr "Home Assistant позволяет только токену администратора читать метки. Очистить метки в настройках плагина или использовать токен администратора."
+
+#: src\lib.rs
+msgid "This tile is out of date. Refresh the plugin, then try again."
+msgstr "Эта плитка устарела. Обновите плагин, а затем попробуйте еще раз."
+
+#: src\lib.rs
+msgid "Home Assistant has no label called {label}. Check the label in the plugin's settings."
+msgstr "Home Assistant не имеет ярлыка {label}. Проверьте ярлык в настройках плагина."
+
+#: src\lib.rs
+msgid "Home Assistant at {address} can't list its devices while one of them reports something it can't send. Find that device in Home Assistant's log, or connect as an administrator to read around it."
+msgstr "Home Assistant на {address} не может перечислить свои устройства, в то время как один из них сообщает что-то, что он не может отправить. Найдите это устройство в журнале Home Assistant или подключитесь как администратор, чтобы прочитать вокруг него."
+
+#: src\lib.rs
+msgid "Home Assistant at {address} turned this TV away with error 403. If a proxy or a firewall stands in front of it, check that it lets this TV through."
+msgstr "Home Assistant на {address} отключил телевизор с ошибкой 403 Если перед ним стоит прокси или брандмауэр, проверьте, пропускает ли он этот телевизор."
+
+#: src\lib.rs
+msgid "Home Assistant at {address} is still starting. The tiles come back by themselves in a minute."
+msgstr "Home Assistant на {address} все еще начинается. Плитки возвращаются сами через минуту."
+
+#: src\lib.rs
+msgid "Home Assistant no longer has {name}. If it was renamed there, its tile catches up in a few minutes."
+msgstr "Home Assistant уже не имеет {name}.Если его переименовать туда, то его плитка догоняет за несколько минут."
+
+#: src\lib.rs
+msgid "Home Assistant can't reach {name}. Check its power and connection, then try again."
+msgstr "Home Assistant не может достичь {name}. Проверьте его мощность и подключение, а затем попробуйте еще раз."
+
+#: src\lib.rs
+msgid "Home Assistant turned that down for {name}. Check the device in Home Assistant."
+msgstr "Home Assistant выключил это для {name}. Проверьте устройство в Home Assistant."
+
+#: src\lib.rs
+msgid "Home Assistant couldn't get {name} to do that. Check the device there, then try again."
+msgstr "Home Assistant не смог заставить {name} сделать это. Проверь устройство там, а потом попробуй еще раз."
+
+#: src\lib.rs
+msgid "Home Assistant is still working on {name}. Look at its tile in a moment."
+msgstr "Home Assistant все еще работает над {name}. Посмотрите на его плитку."
+
+#: src\lib.rs
+msgid "Lights, scenes, blinds, heating, locks and cameras from Home Assistant, starting with the room this TV is in."
+msgstr "Свет, сцены, жалюзи, отопление, замки и камеры от Home Assistant, начиная с комнаты, в которой находится этот телевизор."
+
+#: src\lib.rs
+msgid "This room"
+msgstr "Эта комната"
+
+#: src\lib.rs
+msgid "Rooms"
+msgstr "Комнаты"
+
+#: src\lib.rs src\states.rs
+msgid "Scenes"
+msgstr "Сценарии"
+
+#: src\lib.rs src\states.rs
+msgid "Cameras"
+msgstr "Камеры"
+
+#: src\lib.rs
+msgid "Around the home"
+msgstr "В доме"
+
+#: src\lib.rs
+msgid "Home Assistant address"
+msgstr "Home Assistant адрес"
+
+#: src\lib.rs
+msgid "Like http://192.168.0.20:8123 or http://homeassistant.local:8123."
+msgstr "Как http://192.168.0.20:8123 или http://homeassistant.local:8123."
+
+#: src\lib.rs
+msgid "Access token"
+msgstr "Токен доступа"
+
+#: src\lib.rs
+msgid "Leave it empty to sign in on your phone. Or make a long-lived access token in an administrator's Home Assistant profile, under Security, and paste it here."
+msgstr "Оставьте его пустым для входа на ваш телефон или сделайте токен доступа с длительным сроком действия в профиле администратора Home Assistant, под защитой безопасности, и вставьте его здесь."
+
+#: src\lib.rs
+msgid "Label"
+msgstr "Название"
+
+#: src\lib.rs
+msgid "Shows only what carries this label in Home Assistant, on an entity, a device or a whole area. Left empty, everything shows."
+msgstr "Показано только то, что носит этот ярлык в Home Assistant, на сущности, устройстве или целой области."
+
+#: src\lib.rs
+msgid "Scripts"
+msgstr "Скрипты"
+
+#: src\lib.rs
+msgid "Adds scripts to the Scenes row. Leave it off when most of yours are parts of automations."
+msgstr "Добавляет скрипты в строку Сцены. Оставьте это, когда большинство из вас являются частью автоматизации."
+
+#: src\lib.rs
+msgid "Home Assistant was given nothing to answer."
+msgstr "Home Assistant ничего не ответили."
+
+#: src\lib.rs
+msgid "Home Assistant took too long to answer. Try again in a moment."
+msgstr "Home Assistant потребовалось слишком много времени, чтобы ответить."
+
+#: src\lib.rs
+msgid "This Home Assistant has no assistant to ask. Add Assist there, under Settings, Voice assistants."
+msgstr "У этого Home Assistant нет помощника, чтобы спросить. Добавить помощь там, в разделе Настройки, Голосовые помощники."
+
+#: src\lib.rs
+msgid "In Home Assistant"
+msgstr "В Home Assistant"
+
+#: src\lib.rs
+msgid "In use"
+msgstr "Используется"
+
+#: src\lib.rs
+msgid "Assistant"
+msgstr "Ассистент"
+
+#: src\lib.rs
+msgid "Answers come from {assistant}"
+msgstr "Ответы поступают от {assistant}"
+
+#: src\lib.rs
+msgid "These are the conversation agents set up in Home Assistant. Each answers by its own rules and switches what Home Assistant lets it."
+msgstr "Это агенты разговора, установленные в Home Assistant.Каждый отвечает по своим правилам и переключает то, что позволяет Home Assistant."
+
+#: src\lib.rs
+msgid "{assistant} answers now."
+msgstr "{assistant} ответов."
+
+#: src\lib.rs
+msgid "This TV has no room"
+msgstr "У этого телевизора нет места."
+
+#: src\lib.rs
+msgid "This TV is in {room}"
+msgstr "Телевизор в {room}"
+
+#: src\lib.rs
+msgid "Only {n} room can have its own row on the home screen. Turn it off first."
+msgid_plural "Only {n} rooms can have their own row on the home screen. Turn one of them off first."
+msgstr[0] "Отдельный ряд доступен только для {n} комнаты. Сначала отключите существующий ряд."
+msgstr[1] "Отдельный ряд доступен только для {n} комнат. Сначала отключите существующий ряд."
+msgstr[2] "Отдельный ряд доступен только для {n} комнат. Сначала отключите существующий ряд."
+
+#: src\lib.rs
+msgid "{room} has its own row on the home screen"
+msgstr "{room} имеет собственный ряд на домашнем экране"
+
+#: src\lib.rs
+msgid "{room} has no row of its own"
+msgstr "{room} не имеет собственного ряда"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} off"
+msgstr "{name} скачать"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} on"
+msgstr "{name} на"
+
+#. said once a scene has been set. {name} is the scene's name.
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} set"
+msgstr "{name} комплектация"
+
+#. said once a script has been started. {name} is the script's name.
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} started"
+msgstr "{name} стартовал"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} stopped"
+msgstr "{name} остановлено"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} opening"
+msgstr "{name} Открытие"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} closing"
+msgstr "{name} закрывается"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} paused"
+msgstr "{name} остановлено"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} playing"
+msgstr "{name} играть"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} cleaning"
+msgstr "{name} чистка"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} going home"
+msgstr "{name} - домой"
+
+#: src\presses.rs
+msgid "{name} is jammed. Check the lock, then try again."
+msgstr "{name} заклинило, проверь замок, а потом попробуй еще раз."
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} locked"
+msgstr "{name} заблокирован"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} locking"
+msgstr "{name} Запирание"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} unlocked"
+msgstr "{name} разблокирован"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} unlocking"
+msgstr "{name} Разблокировка"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} disarmed"
+msgstr "{name} обезврежен"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} disarming"
+msgstr "{name} Разоружение"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} armed"
+msgstr "{name} вооруженных"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{name} arming"
+msgstr "{name} вооружение"
+
+#. said once a room's lights have been turned on. {room} is the room's name.
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{room} lights on"
+msgstr "{room} светильники включены"
+
+#. said once a room's lights have been turned off. {room} is the room's name.
+#: src\presses.rs
+msgctxt "after a press"
+msgid "{room} lights off"
+msgstr "{room} свет выключен"
+
+#: src\presses.rs
+msgctxt "after a press"
+msgid "All lights off"
+msgstr "Весь свет выключен"
+
+#. said once the lights that were on have been turned off.
+#: src\presses.rs
+msgid "{n} light off"
+msgid_plural "{n} lights off"
+msgstr[0] "Выключено ламп: {n}"
+msgstr[1] "Выключено ламп: {n}"
+msgstr[2] "Выключено ламп: {n}"
+
+#. {room} is the room a device is in and {state} how it stands, worded to follow the comma, as in "Kitchen, on, 60%".
+#: src\search.rs src\sheets.rs
+msgid "{room}, {state}"
+msgstr "{room}, {state}"
+
+#. names the setting inside "Add the {label} in the plugin's settings."
+#: src\server.rs
+msgctxt "in a sentence"
+msgid "Home Assistant address"
+msgstr "Home Assistant адрес"
+
+#. names the setting inside "Add the {label} in the plugin's settings."
+#: src\server.rs
+msgid "access token"
+msgstr "токен доступа"
+
+#: src\server.rs
+msgid "Home Assistant is still working on the lights. Look at its tile in a moment."
+msgstr "Home Assistant все еще работает над светом. Посмотрите на его плитку."
+
+#: src\server.rs
+msgid "Home Assistant turned that down for the lights. Check the device in Home Assistant."
+msgstr "Home Assistant выключил свет, проверь устройство в Home Assistant."
+
+#: src\server.rs
+msgid "Home Assistant couldn't get the lights to do that. Check the device there, then try again."
+msgstr "Home Assistant не смог заставить свет сделать это. Проверь устройство там, а потом попробуй еще раз."
+
+#. how warm a lamp's white light is.
+#: src\sheets.rs
+msgid "Candlelight"
+msgstr "Свет свечи"
+
+#. how warm a lamp's white light is.
+#: src\sheets.rs
+msgid "Warm"
+msgstr "Тёплый"
+
+#. how warm a lamp's white light is.
+#: src\sheets.rs
+msgid "Neutral"
+msgstr "Нейтральный"
+
+#. how warm a lamp's white light is.
+#: src\sheets.rs
+msgid "Cool"
+msgstr "Холодный"
+
+#. how warm a lamp's white light is.
+#: src\sheets.rs
+msgid "Daylight"
+msgstr "Дневной"
+
+#: src\sheets.rs
+msgid "Red"
+msgstr "Красная"
+
+#: src\sheets.rs
+msgid "Orange"
+msgstr "Оранжевый"
+
+#: src\sheets.rs
+msgid "Yellow"
+msgstr "Жёлтая"
+
+#: src\sheets.rs
+msgid "Green"
+msgstr "Зелёная"
+
+#: src\sheets.rs
+msgid "Turquoise"
+msgstr "Бирюзовый"
+
+#: src\sheets.rs
+msgid "Sky blue"
+msgstr "Голубой"
+
+#: src\sheets.rs
+msgid "Blue"
+msgstr "Синяя"
+
+#: src\sheets.rs
+msgid "Purple"
+msgstr "Фиолетовый"
+
+#: src\sheets.rs
+msgid "Pink"
+msgstr "Розовый"
+
+#: src\sheets.rs
+msgid "Mode"
+msgstr "Режим"
+
+#. a thermostat's ready-made setting, such as Eco or Away.
+#: src\sheets.rs
+msgid "Preset"
+msgstr "Профиль"
+
+#. how hard a thermostat's own fan blows.
+#: src\sheets.rs
+msgctxt "setting"
+msgid "Fan"
+msgstr "Вентилятор"
+
+#. what a speaker or a TV plays from, such as an input or an app.
+#: src\sheets.rs
+msgid "Source"
+msgstr "Источник"
+
+#: src\sheets.rs src\wording.rs
+msgctxt "state"
+msgid "On"
+msgstr "Вкл."
+
+#: src\sheets.rs src\wording.rs
+msgctxt "state"
+msgid "Off"
+msgstr "Выкл."
+
+#. the value beside a setting that is switched on or off, such as "Away mode" or "This TV is in this room".
+#: src\sheets.rs
+msgctxt "a setting's switch"
+msgid "On"
+msgstr "Вкл."
+
+#. the value beside a setting that is switched on or off, such as "Away mode" or "This TV is in this room".
+#: src\sheets.rs
+msgctxt "a setting's switch"
+msgid "Off"
+msgstr "Выкл."
+
+#. a script that is running now.
+#: src\sheets.rs src\wording.rs
+msgid "Running"
+msgstr "Работает"
+
+#: src\sheets.rs
+msgid "Needs its code, so use it in Home Assistant"
+msgstr "Нужен код, так что используйте его в Home Assistant."
+
+#: src\sheets.rs
+msgid "Yes, unlock {name}"
+msgstr "Да, разблокировать {name}"
+
+#: src\sheets.rs
+msgid "This TV"
+msgstr "Этот телевизор"
+
+#: src\sheets.rs
+msgid "None of these"
+msgstr "Ничего из списка"
+
+#: src\sheets.rs
+msgid "Home Assistant has no areas yet. Add some there and they show here as rooms."
+msgstr "У Home Assistant пока нет мест. Добавьте туда, и они покажут здесь комнаты."
+
+#: src\sheets.rs
+msgid "The first row of the home screen shows this room's lights and scenes."
+msgstr "В первом ряду домашнего экрана показаны огни и сцены этой комнаты."
+
+#: src\sheets.rs
+msgid "This TV's room"
+msgstr "Комната с телевизором"
+
+#: src\sheets.rs
+msgid "Choose the room this TV is in"
+msgstr "Выберите комнату, в которой находится телевизор."
+
+#. how many of a room's lights are on, beside "All lights".
+#: src\sheets.rs
+msgid "{n} on"
+msgid_plural "{n} on"
+msgstr[0] "Включено: {n}"
+msgstr[1] "Включено: {n}"
+msgstr[2] "Включено: {n}"
+
+#: src\sheets.rs
+msgid "All lights"
+msgstr "Всё освещение"
+
+#. the heading over a room's lesser switches.
+#: src\sheets.rs
+msgid "More"
+msgstr "Ещё"
+
+#: src\sheets.rs
+msgid "This TV is in this room"
+msgstr "Телевизор в этой комнате"
+
+#. a switch in a room's sheet that gives the room a row of its own on the home screen.
+#: src\sheets.rs
+msgid "Its own row on the home screen"
+msgstr "Собственный ряд на домашнем экране"
+
+#: src\sheets.rs src\tiles.rs
+msgid "Not in a room"
+msgstr "Вне комнат"
+
+#: src\sheets.rs
+msgid "Give these an area in Home Assistant and they move to its room."
+msgstr "Дайте им площадь в Home Assistant, и они переместятся в его комнату."
+
+#. a button that turns off every light that is on.
+#: src\sheets.rs
+msgctxt "button"
+msgid "All lights off"
+msgstr "Весь свет выключен"
+
+#: src\sheets.rs
+msgid "Yes, turn off {n} light"
+msgid_plural "Yes, turn off {n} lights"
+msgstr[0] "Да, выключить {n} лампу"
+msgstr[1] "Да, выключить {n} лампы"
+msgstr[2] "Да, выключить {n} ламп"
+
+#: src\sheets.rs
+msgid "All lights are off"
+msgstr "Все огни выключены"
+
+#: src\sheets.rs
+msgid "{n} light"
+msgid_plural "{n} lights"
+msgstr[0] "{n} лампа"
+msgstr[1] "{n} лампы"
+msgstr[2] "{n} ламп"
+
+#. ends "3 lights in 2 rooms".
+#: src\sheets.rs
+msgid "in {n} room"
+msgid_plural "in {n} rooms"
+msgstr[0] "в {n} комнате"
+msgstr[1] "в {n} комнатах"
+msgstr[2] "в {n} комнатах"
+
+#. {spread} is the rest of the line, such as "in 2 rooms".
+#: src\sheets.rs
+msgid "{n} light {spread}"
+msgid_plural "{n} lights {spread}"
+msgstr[0] "{n} лампа {spread}"
+msgstr[1] "{n} лампы {spread}"
+msgstr[2] "{n} ламп {spread}"
+
+#. the title of the list of lights that are on.
+#: src\sheets.rs
+msgid "Lights on"
+msgstr "Свет включён"
+
+#: src\sheets.rs src\tiles.rs src\wording.rs
+msgid "Not responding"
+msgstr "Нет ответа"
+
+#: src\sheets.rs src\wording.rs
+msgctxt "state"
+msgid "Open"
+msgstr "Открыть"
+
+#: src\sheets.rs src\wording.rs
+msgctxt "state"
+msgid "Closed"
+msgstr "Закрыто"
+
+#: src\sheets.rs src\wording.rs
+msgctxt "state"
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: src\sheets.rs
+msgid "Doors and windows"
+msgstr "Двери и окна"
+
+#: src\sheets.rs src\states.rs
+msgid "Locks"
+msgstr "Замки"
+
+#: src\sheets.rs
+msgid "Who is home"
+msgstr "Кто дома"
+
+#: src\sheets.rs
+msgid "Batteries"
+msgstr "Батареи"
+
+#: src\sheets.rs
+msgid "Check its power and connection"
+msgstr "Проверьте его мощность и подключение"
+
+#. the row that turns a device on or off.
+#: src\sheets.rs
+msgctxt "on or off"
+msgid "Power"
+msgstr "Питание"
+
+#: src\sheets.rs
+msgid "Brightness"
+msgstr "Яркость"
+
+#. how warm a lamp's white light is.
+#: src\sheets.rs
+msgid "Warmth"
+msgstr "Теплота света"
+
+#: src\sheets.rs
+msgid "Colour"
+msgstr "Цвет"
+
+#: src\sheets.rs
+msgid "In this group"
+msgstr "В этой группе"
+
+#: src\sheets.rs
+msgid "Speed"
+msgstr "Скорость"
+
+#. whether a fan turns from side to side.
+#: src\sheets.rs
+msgid "Oscillate"
+msgstr "Поворот"
+
+#: src\sheets.rs
+msgctxt "button"
+msgid "Stop"
+msgstr "Стоп"
+
+#: src\sheets.rs
+msgctxt "button"
+msgid "Open"
+msgstr "Открыть"
+
+#: src\sheets.rs
+msgid "Yes, open {name}"
+msgstr "Да, открыт {name}"
+
+#: src\sheets.rs
+msgctxt "button"
+msgid "Close"
+msgstr "Закрыть"
+
+#: src\sheets.rs
+msgid "Yes, close {name}"
+msgstr "Да, близко {name}"
+
+#. shown before a garage door or a gate is moved.
+#: src\sheets.rs
+msgid "Check that nothing is in its way first."
+msgstr "Убедитесь, что ничего не мешает в первую очередь."
+
+#. how far a blind is open.
+#: src\sheets.rs
+msgid "Position"
+msgstr "Положение"
+
+#. the angle of a blind's slats.
+#: src\sheets.rs
+msgid "Tilt"
+msgstr "Наклон"
+
+#: src\sheets.rs
+msgid "Needs its code, so unlock it in Home Assistant"
+msgstr "Нужен код, так что разблокируйте его в Home Assistant."
+
+#: src\sheets.rs
+msgid "Needs its code, so lock it in Home Assistant"
+msgstr "Нужен код, так что заблокируйте его в Home Assistant."
+
+#: src\sheets.rs
+msgctxt "button"
+msgid "Lock"
+msgstr "Запереть"
+
+#: src\sheets.rs
+msgctxt "button"
+msgid "Unlock"
+msgstr "Отпереть"
+
+#. how warm and how humid it is now, as in "21°, 45%".
+#: src\sheets.rs
+msgid "{temperature}, {humidity}"
+msgstr "{temperature}, {humidity}"
+
+#. the row that shows the reading as it is now.
+#: src\sheets.rs
+msgid "Now"
+msgstr "Сейчас"
+
+#. the temperature below which the heating comes on.
+#: src\sheets.rs
+msgid "Heat to"
+msgstr "Нагреть до"
+
+#. the temperature above which the cooling comes on.
+#: src\sheets.rs
+msgid "Cool to"
+msgstr "Охладить до"
+
+#: src\sheets.rs
+msgid "Temperature"
+msgstr "Температура"
+
+#. a water heater's setting for when nobody is home.
+#: src\sheets.rs
+msgid "Away mode"
+msgstr "Режим отсутствия"
+
+#: src\sheets.rs
+msgid "Humidity"
+msgstr "Влажность"
+
+#: src\sheets.rs
+msgid "Turn on"
+msgstr "Включить"
+
+#: src\sheets.rs
+msgctxt "button"
+msgid "Pause"
+msgstr "Пауза"
+
+#: src\sheets.rs
+msgctxt "button"
+msgid "Play"
+msgstr "Воспроизвести"
+
+#: src\sheets.rs
+msgid "Volume"
+msgstr "Громкость"
+
+#: src\sheets.rs
+msgid "Muted"
+msgstr "Звук выключен"
+
+#. a button that skips to the next track.
+#: src\sheets.rs
+msgctxt "track"
+msgid "Next"
+msgstr "Далее"
+
+#. a button that goes back to the track before.
+#: src\sheets.rs
+msgctxt "track"
+msgid "Previous"
+msgstr "Назад"
+
+#: src\sheets.rs
+msgid "Turn off"
+msgstr "Выключить"
+
+#: src\sheets.rs
+msgctxt "button"
+msgid "Start"
+msgstr "Начать"
+
+#. a button that sends a robot vacuum back to its dock.
+#: src\sheets.rs
+msgid "Send home"
+msgstr "Вернуть на базу"
+
+#. a button that makes a robot vacuum sound, so it can be found.
+#: src\sheets.rs
+msgid "Find it"
+msgstr "Найти"
+
+#. how hard a robot vacuum sucks.
+#: src\sheets.rs
+msgctxt "suction"
+msgid "Power"
+msgstr "Питание"
+
+#: src\sheets.rs
+msgid "Needs its code, so arm it in Home Assistant"
+msgstr "Нужен его код, так что вооружай его в Home Assistant."
+
+#. buttons that arm an alarm in its mode for people at home, for everyone out, and for the night.
+#: src\sheets.rs
+msgid "Arm home"
+msgstr "Охрана дома"
+
+#. buttons that arm an alarm in its mode for people at home, for everyone out, and for the night.
+#: src\sheets.rs
+msgid "Arm away"
+msgstr "Охрана в отсутствие хозяев"
+
+#. buttons that arm an alarm in its mode for people at home, for everyone out, and for the night.
+#: src\sheets.rs
+msgid "Arm night"
+msgstr "Ночная охрана"
+
+#: src\sheets.rs
+msgid "Needs its code, so disarm it in Home Assistant"
+msgstr "Нужен код, так что разоружи его в Home Assistant."
+
+#: src\sheets.rs
+msgid "Disarm"
+msgstr "Снять с охраны"
+
+#: src\sheets.rs
+msgid "Yes, disarm {name}"
+msgstr "Да, разоружить {name}"
+
+#. the row that says how a device stands.
+#: src\sheets.rs
+msgid "State"
+msgstr "Состояние"
+
+#: src\states.rs src\wording.rs
+msgid "Scene"
+msgstr "Сценарий"
+
+#: src\states.rs src\wording.rs
+msgid "Script"
+msgstr "Скрипт"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Light"
+msgstr "Освещение"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Blind"
+msgstr "Жалюзи"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Thermostat"
+msgstr "Термостат"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Fan"
+msgstr "Вентилятор"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Speaker"
+msgstr "Колонка"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Switch"
+msgstr "Переключить"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Lock"
+msgstr "Запереть"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Vacuum"
+msgstr "Пылесос"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Humidifier"
+msgstr "Увлажнитель"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Water heater"
+msgstr "Водонагреватель"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Alarm"
+msgstr "Сигнализация"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Camera"
+msgstr "Камера"
+
+#: src\states.rs
+msgid "Person"
+msgstr "Человек"
+
+#: src\states.rs
+msgid "Weather"
+msgstr "Погода"
+
+#: src\states.rs
+msgctxt "device"
+msgid "Sensor"
+msgstr "Датчик"
+
+#: src\states.rs src\wording.rs
+msgid "Lights"
+msgstr "Освещение"
+
+#: src\states.rs
+msgid "Blinds and doors"
+msgstr "Жалюзи и двери"
+
+#: src\states.rs
+msgid "Climate"
+msgstr "Климат"
+
+#: src\states.rs
+msgid "Fans"
+msgstr "Вентиляторы"
+
+#: src\states.rs
+msgid "Speakers and TVs"
+msgstr "Колонки и телевизоры"
+
+#: src\states.rs
+msgid "Switches"
+msgstr "Выключатели"
+
+#: src\states.rs
+msgid "Vacuums"
+msgstr "Пылесосы"
+
+#: src\states.rs
+msgid "Alarm"
+msgstr "Сигнализация"
+
+#: src\states.rs
+msgid "Sensors"
+msgstr "Датчики"
+
+#. the title of the row that shows the whole home when it has no rooms.
+#: src\tiles.rs
+msgctxt "the whole home"
+msgid "Home"
+msgstr "Главная"
+
+#: src\tiles.rs
+msgid "Other rooms"
+msgstr "Другие комнаты"
+
+#: src\tiles.rs
+msgid "Whole room"
+msgstr "Вся комната"
+
+#: src\tiles.rs
+msgid "Choose this room"
+msgstr "Выбрать эту комнату"
+
+#: src\tiles.rs
+msgid "See its lights here"
+msgstr "Смотрите его огни здесь"
+
+#. why the rooms are not shown to someone who signed in on a phone with a user that is not an administrator.
+#. why a very large home is shown without its rooms.
+#: src\tiles.rs
+msgid "No rooms shown"
+msgstr "Нет видимых комнат"
+
+#. why the rooms are not shown to someone who signed in on a phone with a user that is not an administrator.
+#: src\tiles.rs
+msgid "Needs an admin user"
+msgstr "Нужен пользователь admin"
+
+#: src\tiles.rs
+msgid "Needs an admin token"
+msgstr "Нужен токен admin"
+
+#. why a very large home is shown without its rooms.
+#. a tile that says battery levels are not shown, in a home with too many devices to read its sensors.
+#: src\tiles.rs
+msgid "Too many devices"
+msgstr "Слишком много устройств"
+
+#: src\tiles.rs
+msgid "No rooms yet"
+msgstr "Пока нет комнат"
+
+#: src\tiles.rs
+msgid "Areas show as rooms"
+msgstr "Пространства показаны как комнаты"
+
+#: src\tiles.rs
+msgid "Gas detected"
+msgstr "Обнаружен газ"
+
+#. CO is carbon monoxide.
+#: src\tiles.rs
+msgid "CO detected"
+msgstr "Обнаружен угарный газ"
+
+#: src\tiles.rs
+msgid "Smoke detected"
+msgstr "Обнаружен дым"
+
+#: src\tiles.rs
+msgid "Water leak"
+msgstr "Утечка воды"
+
+#. every lock in the home is locked.
+#: src\tiles.rs
+msgid "All locked"
+msgstr "Все заперто"
+
+#. every lock in the home is locked.
+#: src\tiles.rs
+msgid "{n} lock"
+msgid_plural "{n} locks"
+msgstr[0] "{n} замок"
+msgstr[1] "{n} замка"
+msgstr[2] "{n} замков"
+
+#. how many locks cannot be said to be locked or not, since they have not reported or do not answer. Their names follow on the next line.
+#: src\tiles.rs
+msgid "{n} lock unknown"
+msgid_plural "{n} locks unknown"
+msgstr[0] "Замки с неизвестным состоянием: {n}"
+msgstr[1] "Замки с неизвестным состоянием: {n}"
+msgstr[2] "Замки с неизвестным состоянием: {n}"
+
+#: src\tiles.rs
+msgid "{n} lock unlocked"
+msgid_plural "{n} locks unlocked"
+msgstr[0] "Открыто замков: {n}"
+msgstr[1] "Открыто замков: {n}"
+msgstr[2] "Открыто замков: {n}"
+
+#. every door and window in the home is closed.
+#: src\tiles.rs
+msgid "All closed"
+msgstr "Все закрыто"
+
+#. every door and window in the home is closed.
+#: src\tiles.rs
+msgid "{n} door or window"
+msgid_plural "{n} doors and windows"
+msgstr[0] "Окна и двери: {n}"
+msgstr[1] "Окна и двери: {n}"
+msgstr[2] "Окна и двери: {n}"
+
+#. how many doors and windows cannot be said to be open or closed, since their sensor has not reported or does not answer. Their names follow on the next line.
+#: src\tiles.rs
+msgid "{n} unknown"
+msgid_plural "{n} unknown"
+msgstr[0] "Состояние неизвестно: {n}"
+msgstr[1] "Состояние неизвестно: {n}"
+msgstr[2] "Состояние неизвестно: {n}"
+
+#. {name} is a door, a window or a lock that stands open.
+#: src\tiles.rs
+msgid "{name} open"
+msgstr "{name} Открыть"
+
+#. how many doors and windows stand open.
+#: src\tiles.rs
+msgid "{n} left open"
+msgid_plural "{n} left open"
+msgstr[0] "Оставлено открытыми: {n}"
+msgstr[1] "Оставлено открытыми: {n}"
+msgstr[2] "Оставлено открытыми: {n}"
+
+#. {name} is what a battery is in and {level} how full it is, such as 9%.
+#: src\tiles.rs
+msgid "{name}, {level}"
+msgstr "{name}, {level}"
+
+#: src\tiles.rs
+msgid "Battery low"
+msgstr "Аккумулятор низкий"
+
+#: src\tiles.rs
+msgid "{n} battery low"
+msgid_plural "{n} batteries low"
+msgstr[0] "Низкий заряд: {n}"
+msgstr[1] "Низкий заряд: {n}"
+msgstr[2] "Низкий заряд: {n}"
+
+#. a tile that says battery levels are not shown, in a home with too many devices to read its sensors.
+#: src\tiles.rs
+msgid "Batteries not shown"
+msgstr "Батареи не показаны"
+
+#. {name} is a person who is out.
+#: src\tiles.rs
+msgid "{name} away"
+msgstr "{name} в сторону"
+
+#. {first} and {second} are two people who are out.
+#: src\tiles.rs
+msgid "{first} and {second} away"
+msgstr "{first} и {second} вдали"
+
+#. how many people are out.
+#: src\tiles.rs
+msgid "{n} away"
+msgid_plural "{n} away"
+msgstr[0] "Вне дома: {n}"
+msgstr[1] "Вне дома: {n}"
+msgstr[2] "Вне дома: {n}"
+
+#: src\tiles.rs
+msgid "Nobody home"
+msgstr "Никого нет дома"
+
+#. {name} is a person who is at home.
+#: src\tiles.rs
+msgid "{name} home"
+msgstr "{name} Домой"
+
+#. {first} and {second} are two people who are at home.
+#: src\tiles.rs
+msgid "{first} and {second} home"
+msgstr "{first} и {second} дома"
+
+#: src\tiles.rs
+msgid "{n} person home"
+msgid_plural "{n} people home"
+msgstr[0] "Дома {n} человек"
+msgstr[1] "Дома {n} человека"
+msgstr[2] "Дома {n} человек"
+
+#. {reading} is a temperature with its scale, such as 12°C.
+#: src\tiles.rs
+msgid "{reading} outside"
+msgstr "{reading} снаружи"
+
+#. no light in the home is on.
+#: src\tiles.rs
+msgctxt "state"
+msgid "All lights off"
+msgstr "Весь свет выключен"
+
+#: src\tiles.rs
+msgid "{name} unlocked"
+msgstr "{name} разблокирован"
+
+#: src\tiles.rs
+msgid "{name} unlocking"
+msgstr "{name} Разблокировка"
+
+#: src\tiles.rs
+msgid "{name} locking"
+msgstr "{name} Запирание"
+
+#: src\tiles.rs
+msgid "{name} jammed"
+msgstr "{name} заклинило"
+
+#: src\tiles.rs
+msgid "{name} opening"
+msgstr "{name} Открытие"
+
+#. {name} is a lock and {state} how it stands, in a word this plugin has no wording for.
+#: src\tiles.rs
+msgid "{name} {state}"
+msgstr "{name} {state}"
+
+#: src\wording.rs
+msgid "TV"
+msgstr "ТВ ТВ"
+
+#. {share} is a whole number, as in 60%.
+#: src\wording.rs
+msgid "{share}%"
+msgstr "{share}%"
+
+#. how long a door has been open or a lock unlocked.
+#: src\wording.rs
+msgid "For {n} minute"
+msgid_plural "For {n} minutes"
+msgstr[0] "На {n} мин"
+msgstr[1] "На {n} мин"
+msgstr[2] "На {n} мин"
+
+#. how long a door has been open or a lock unlocked.
+#: src\wording.rs
+msgid "For {n} hour"
+msgid_plural "For {n} hours"
+msgstr[0] "На {n} ч"
+msgstr[1] "На {n} ч"
+msgstr[2] "На {n} ч"
+
+#. how long a door has been open or a lock unlocked.
+#: src\wording.rs
+msgid "For {n} day"
+msgid_plural "For {n} days"
+msgstr[0] "На {n} день"
+msgstr[1] "На {n} дня"
+msgstr[2] "На {n} дней"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "on"
+msgstr "вкл."
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "off"
+msgstr "выкл."
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "unknown"
+msgstr "неизвестный"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "open"
+msgstr "открытый"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "closed"
+msgstr "закрытый"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "opening"
+msgstr "открытие"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Opening"
+msgstr "Открытие"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "closing"
+msgstr "закрытие"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Closing"
+msgstr "закрытие"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "locked"
+msgstr "запертый"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Locked"
+msgstr "Запертый"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "unlocked"
+msgstr "разблокированный"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Unlocked"
+msgstr "Незапертый"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "locking"
+msgstr "блокировка"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Locking"
+msgstr "Запирать"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "unlocking"
+msgstr "разблокировать"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Unlocking"
+msgstr "Разблокировать"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "jammed"
+msgstr "заклинило"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Jammed"
+msgstr "джем"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "playing"
+msgstr "играть"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Playing"
+msgstr "Воспроизводится"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "paused"
+msgstr "задерживать"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Paused"
+msgstr "Приостановлено"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "idle"
+msgstr "простаивать"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Idle"
+msgstr "безделье"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "standby"
+msgstr "стоячий"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Standby"
+msgstr "Режим ожидания"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "buffering"
+msgstr "буферизация"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Buffering"
+msgstr "буферизация"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "cleaning"
+msgstr "чистить"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Cleaning"
+msgstr "уборка"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "docked"
+msgstr "пристыкованный"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Docked"
+msgstr "пристыкованный"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "disarmed"
+msgstr "разоруженный"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Disarmed"
+msgstr "обезоруженный"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "arming"
+msgstr "вооружение"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Arming"
+msgstr "Вооружение"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "disarming"
+msgstr "разоружение"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Disarming"
+msgstr "разоружение"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "triggered"
+msgstr "вызванный"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Triggered"
+msgstr "спровоцированный"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "recording"
+msgstr "запись"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Recording"
+msgstr "Запись"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "streaming"
+msgstr "потоковый"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Streaming"
+msgstr "потоковое"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "heat"
+msgstr "тепло"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Heat"
+msgstr "жара"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "cool"
+msgstr "прохладно"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Cool"
+msgstr "Холодный"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "heat and cool"
+msgstr "тепло и прохлада"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Heat and cool"
+msgstr "Тепло и прохлада"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "auto"
+msgstr "авто"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Auto"
+msgstr "Автомат"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "dry"
+msgstr "сухой"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Dry"
+msgstr "сухой"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "fan only"
+msgstr "только фанат"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Fan only"
+msgstr "Только фанат"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "none"
+msgstr "нет"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "None"
+msgstr "Нет"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "eco"
+msgstr "эко"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Eco"
+msgstr "Экономика"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "away"
+msgstr "уходить"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Away"
+msgstr "В сторону"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "boost"
+msgstr "повышать"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Boost"
+msgstr "Повышать"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "comfort"
+msgstr "комфорт"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Comfort"
+msgstr "Удобство"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "home"
+msgstr "дом"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Home"
+msgstr "Главная"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "sleep"
+msgstr "спать"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Sleep"
+msgstr "спать"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "activity"
+msgstr "деятельность"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Activity"
+msgstr "Деятельность"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "low"
+msgstr "низкий"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Low"
+msgstr "низкий"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "medium"
+msgstr "средний"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Medium"
+msgstr "Средне"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "high"
+msgstr "высокий"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "High"
+msgstr "высокий"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "top"
+msgstr "топ"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Top"
+msgstr "Топ"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "middle"
+msgstr "середина"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Middle"
+msgstr "Средний"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "focus"
+msgstr "фокус"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Focus"
+msgstr "фокусироваться"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "diffuse"
+msgstr "рассеянный"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Diffuse"
+msgstr "диффузный"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "electric"
+msgstr "электрический"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Electric"
+msgstr "Электрический"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "performance"
+msgstr "исполнение"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Performance"
+msgstr "Выступление"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "high demand"
+msgstr "Высокий спрос"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "High demand"
+msgstr "Высокий спрос"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "heat pump"
+msgstr "тепловой насос"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Heat pump"
+msgstr "Тепловой насос"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "gas"
+msgstr "газ"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Gas"
+msgstr "Газ"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "normal"
+msgstr "нормальный"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Normal"
+msgstr "Обычный"
+
+#: src\wording.rs
+msgctxt "mode, after a comma"
+msgid "baby"
+msgstr "ребенок"
+
+#: src\wording.rs
+msgctxt "mode"
+msgid "Baby"
+msgstr "Малыш"
+
+#. two names in a list, as in "Kitchen, Hall, Office".
+#: src\wording.rs
+msgid "{first}, {next}"
+msgstr "{first}, {next}"
+
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "not responding"
+msgstr "Не отвечать"
+
+#. {mode} is a fan's mode, such as "auto".
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "on, {mode}"
+msgstr "на {mode}"
+
+#. {mode} is a fan's mode, such as "auto".
+#: src\wording.rs
+msgid "On, {mode}"
+msgstr "На {mode}"
+
+#. how far a blind is open, as in "40% open".
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "{position} open"
+msgstr "{position} Открыть"
+
+#. how far a blind is open, as in "40% open".
+#: src\wording.rs
+msgid "{position} open"
+msgstr "{position} Открыть"
+
+#. {title} is what a speaker or a TV is playing.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "playing, {title}"
+msgstr "Игры, {title}"
+
+#. {title} is what a speaker or a TV is playing.
+#: src\wording.rs
+msgid "Playing, {title}"
+msgstr "Игры, {title}"
+
+#. {title} is what a speaker or a TV was playing when it was paused.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "paused, {title}"
+msgstr "Задержка, {title}"
+
+#. {title} is what a speaker or a TV was playing when it was paused.
+#: src\wording.rs
+msgid "Paused, {title}"
+msgstr "Пауза, {title}"
+
+#. a robot vacuum on its way back to its dock.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "going home"
+msgstr "домой"
+
+#. a robot vacuum on its way back to its dock.
+#: src\wording.rs
+msgid "Going home"
+msgstr "Идти домой"
+
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "needs attention"
+msgstr "Требуется внимание"
+
+#: src\wording.rs
+msgid "Needs attention"
+msgstr "Требует внимания"
+
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "scene"
+msgstr "сцена"
+
+#. a script that is running now.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "running"
+msgstr "бегать"
+
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "script"
+msgstr "сценарий"
+
+#. an alarm armed in its mode for when people are at home.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "armed, home"
+msgstr "Вооруженный, домой"
+
+#. an alarm armed in its mode for when people are at home.
+#: src\wording.rs
+msgid "Armed, home"
+msgstr "Вооруженный, домой"
+
+#. an alarm armed in its mode for when everyone is out.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "armed, away"
+msgstr "вооруженный, вдали"
+
+#. an alarm armed in its mode for when everyone is out.
+#: src\wording.rs
+msgid "Armed, away"
+msgstr "Вооружен, вон."
+
+#. an alarm armed in its mode for the night.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "armed, night"
+msgstr "Вооруженный, ночь"
+
+#. an alarm armed in its mode for the night.
+#: src\wording.rs
+msgid "Armed, night"
+msgstr "Вооруженный, ночь"
+
+#. an alarm armed in its mode for when the home is left for days.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "armed, vacation"
+msgstr "Вооружённый, отпуск"
+
+#. an alarm armed in its mode for when the home is left for days.
+#: src\wording.rs
+msgid "Armed, vacation"
+msgstr "Вооружённый, отпуск"
+
+#: src\wording.rs
+msgctxt "state, after a comma"
+msgid "armed"
+msgstr "вооруженный"
+
+#: src\wording.rs
+msgctxt "state"
+msgid "Armed"
+msgstr "вооруженный"
+
+#. an alarm counting down before it sounds, so the person coming in can disarm it.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "entry delay"
+msgstr "Задержка с вводом"
+
+#. an alarm counting down before it sounds, so the person coming in can disarm it.
+#: src\wording.rs
+msgid "Entry delay"
+msgstr "Задержка во въезде"
+
+#: src\wording.rs
+msgctxt "presence, after a comma"
+msgid "home"
+msgstr "дом"
+
+#: src\wording.rs
+msgctxt "presence"
+msgid "Home"
+msgstr "Главная"
+
+#: src\wording.rs
+msgctxt "presence, after a comma"
+msgid "away"
+msgstr "уходить"
+
+#: src\wording.rs
+msgctxt "presence"
+msgid "Away"
+msgstr "В сторону"
+
+#. {level} is a lamp's brightness or a fan's speed, such as 60%.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "on, {level}"
+msgstr "на {level}"
+
+#. {level} is a lamp's brightness or a fan's speed, such as 60%.
+#: src\wording.rs
+msgid "On, {level}"
+msgstr "На {level}"
+
+#. {now} is a reading and {target} what the device is set to: temperatures such as 21°, or humidities such as 50%.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "{now}, set to {target}"
+msgstr "{now}, установленный на {target}"
+
+#. {now} is a reading and {target} what the device is set to: temperatures such as 21°, or humidities such as 50%.
+#: src\wording.rs
+msgid "{now}, set to {target}"
+msgstr "{now}, установленный на {target}"
+
+#. {target} is what a device is set to: a temperature such as 21°, or a humidity such as 50%.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "set to {target}"
+msgstr "Настройка на {target}"
+
+#. {target} is what a device is set to: a temperature such as 21°, or a humidity such as 50%.
+#: src\wording.rs
+msgid "Set to {target}"
+msgstr "Настройка на {target}"
+
+#. a thermostat that is off, and {now} is how warm the room is, such as 19°.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "off, {now}"
+msgstr "выключено, {now}"
+
+#. a thermostat that is off, and {now} is how warm the room is, such as 19°.
+#: src\wording.rs
+msgid "Off, {now}"
+msgstr "Выключено, {now}"
+
+#. {now} is how warm the room is, and the thermostat keeps it between {low} and {high}.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "{now}, {low} to {high}"
+msgstr "{now}, от {low} до {high}"
+
+#. {now} is how warm the room is, and the thermostat keeps it between {low} and {high}.
+#: src\wording.rs
+msgid "{now}, {low} to {high}"
+msgstr "{now}, от {low} до {high}"
+
+#. {now} is how warm the room is and {target} how warm the thermostat is making it.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "{now}, heating to {target}"
+msgstr "{now}, нагрев до {target}"
+
+#. {now} is how warm the room is and {target} how warm the thermostat is making it.
+#: src\wording.rs
+msgid "{now}, heating to {target}"
+msgstr "{now}, нагрев до {target}"
+
+#. {now} is how warm the room is and {target} how cool the thermostat is making it.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "{now}, cooling to {target}"
+msgstr "{now}, охлаждение до {target}"
+
+#. {now} is how warm the room is and {target} how cool the thermostat is making it.
+#: src\wording.rs
+msgid "{now}, cooling to {target}"
+msgstr "{now}, охлаждение до {target}"
+
+#. the two temperatures a thermostat keeps the room between.
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "{low} to {high}"
+msgstr "От {low} до {high}"
+
+#. the two temperatures a thermostat keeps the room between.
+#: src\wording.rs
+msgid "{low} to {high}"
+msgstr "От {low} до {high}"
+
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "heating to {target}"
+msgstr "Нагрев до {target}"
+
+#: src\wording.rs
+msgid "Heating to {target}"
+msgstr "Отопление до {target}"
+
+#: src\wording.rs
+msgctxt "after a comma"
+msgid "cooling to {target}"
+msgstr "Охлаждение до {target}"
+
+#: src\wording.rs
+msgid "Cooling to {target}"
+msgstr "Охлаждение до {target}"
+
+#: src\wording.rs
+msgid "Clear"
+msgstr "Очистить"
+
+#: src\wording.rs
+msgid "Cloudy"
+msgstr "Облачно"
+
+#: src\wording.rs
+msgid "Fog"
+msgstr "Туман"
+
+#: src\wording.rs
+msgid "Hail"
+msgstr "Град"
+
+#: src\wording.rs
+msgid "Thunderstorm"
+msgstr "Гроза"
+
+#: src\wording.rs
+msgid "Thunder and rain"
+msgstr "Гроза с дождём"
+
+#: src\wording.rs
+msgid "Partly cloudy"
+msgstr "Переменная облачность"
+
+#: src\wording.rs
+msgid "Heavy rain"
+msgstr "Сильный дождь"
+
+#: src\wording.rs
+msgid "Rain"
+msgstr "Дождь"
+
+#: src\wording.rs
+msgid "Snow"
+msgstr "Снег"
+
+#: src\wording.rs
+msgid "Sleet"
+msgstr "Мокрый снег"
+
+#: src\wording.rs
+msgid "Sunny"
+msgstr "Солнечно"
+
+#: src\wording.rs
+msgid "Windy"
+msgstr "Ветрено"

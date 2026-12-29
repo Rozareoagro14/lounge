@@ -1,0 +1,409 @@
+# Lounge, arr: ru
+#
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src\lib.rs
+msgid "Sonarr and Radarr"
+msgstr "Сонарр и Радарр"
+
+#: src\lib.rs
+msgid "What is coming up, downloading now and newly arrived, from your Sonarr and Radarr."
+msgstr "То, что происходит, загружается сейчас и только что прибыло, из вашего Сонарра и Радарра."
+
+#: src\lib.rs
+msgid "Coming up on Sonarr and Radarr"
+msgstr "Появляется на Sonarr и Radarr"
+
+#: src\lib.rs
+msgid "Downloading on Sonarr and Radarr"
+msgstr "Скачать на Sonarr и Radarr"
+
+#: src\lib.rs
+msgid "New on Sonarr and Radarr"
+msgstr "Новые видео на Sonarr и Radarr"
+
+#. URL base is the name of a setting in Sonarr.
+#: src\lib.rs
+msgid "Sonarr address"
+msgstr "Адрес Sonarr"
+
+#. URL base is the name of a setting in Sonarr.
+#: src\lib.rs
+msgid "Like http://192.168.0.10:8989, or …:8989/sonarr if you gave it a URL base. Leave empty if you only run Radarr."
+msgstr "Например, http://192.168.0.10:8989, или...:8989/sonarr, если вы дали ему базу URL. Оставьте пустой, если вы только запустите Radarr."
+
+#. Settings, General and Security are names in Sonarr's own pages.
+#: src\lib.rs
+msgid "Sonarr API key"
+msgstr "Ключ API Sonarr"
+
+#. Settings, General and Security are names in Sonarr's own pages.
+#: src\lib.rs
+msgid "In Sonarr under Settings, General, Security. It is 32 characters, easiest pasted from the phone companion."
+msgstr "В Sonarr откройте Settings → General → Security. Ключ из 32 символов удобнее вставить с телефона."
+
+#. URL base is the name of a setting in Radarr.
+#: src\lib.rs
+msgid "Radarr address"
+msgstr "Адрес Radarr"
+
+#. URL base is the name of a setting in Radarr.
+#: src\lib.rs
+msgid "Like http://192.168.0.10:7878, or …:7878/radarr if you gave it a URL base. Leave empty if you only run Sonarr."
+msgstr "Например, http://192.168.0.10:7878, или...:7878/radarr, если вы дали ему базу URL. Оставьте пустой, если вы только запустите Sonarr."
+
+#. Settings, General and Security are names in Radarr's own pages.
+#: src\lib.rs
+msgid "Radarr API key"
+msgstr "Ключ API Radarr"
+
+#. Settings, General and Security are names in Radarr's own pages.
+#: src\lib.rs
+msgid "In Radarr under Settings, General, Security. It is 32 characters, easiest pasted from the phone companion."
+msgstr "В Радарре под Настройки, генерал, Безопасность. Это 32 символа, проще всего вставленные из телефона компаньона."
+
+#. Coming up is this plugin's row of what airs or is released soon.
+#: src\lib.rs
+msgid "Days ahead"
+msgstr "На сколько дней вперёд"
+
+#. Coming up is this plugin's row of what airs or is released soon.
+#: src\lib.rs
+msgid "How many days ahead Coming up looks, from 1 to 60. Yesterday is always shown too."
+msgstr "Сколько дней впереди Грядущее выглядит, от 1 до 60. Вчера тоже всегда показывают."
+
+#: src\lib.rs
+msgid "Open with the TV's own search"
+msgstr "Откройте поиск по телевизору"
+
+#: src\lib.rs
+msgid "On, a title opens in the TV's own search, which on Google TV lists where it streams. Off, Lounge searches your apps and plugins for it, so a Jellyfin or Plex plugin that is on finds it."
+msgstr "Включите заголовок в собственном поиске телевизора, который на Google TV листах, где он транслируется. Вне, Lounge ищет ваши приложения и плагины для него, так что Jellyfin или Plex плагин, который включен, находит его."
+
+#: src\lib.rs
+msgid "Nothing to show yet. Add a Sonarr or Radarr address and API key in the plugin's settings."
+msgstr "Добавить адрес Sonarr или Radarr и ключ API в настройках плагина."
+
+#. {service} is Sonarr or Radarr. The title of the row of what airs or is released soon.
+#: src\lib.rs
+msgid "Coming up on {service}"
+msgstr "Появится на {service}"
+
+#. {service} is Sonarr or Radarr.
+#: src\lib.rs
+msgid "Downloading on {service}"
+msgstr "Скачать на {service}"
+
+#. {service} is Sonarr or Radarr. The title of the row of what has just arrived.
+#: src\lib.rs
+msgid "New on {service}"
+msgstr "Новый {service}"
+
+#. names the setting inside "Add the {label} in the plugin's settings." {service} is Sonarr or Radarr.
+#: src\lib.rs
+msgid "{service} API key"
+msgstr "{service} API Ключ"
+
+#: src\lib.rs
+msgid "{service} sent more than this plugin can read in one go. Try again later."
+msgstr "{service} отправлено больше, чем этот плагин может прочитать за один раз. Попробуйте еще раз позже."
+
+#: src\lib.rs
+msgid "{service} rejected the API key. Check it in the plugin's settings."
+msgstr "{service} отклонил ключ API. Проверьте его в настройках плагина."
+
+#. {service} and {other} are each Sonarr or Radarr, or another program's name.
+#: src\lib.rs
+msgid "The {service} address answers as {other}. Check the addresses in the plugin's settings."
+msgstr "Адрес {service} отвечает как {other}. Проверьте адреса в настройках плагина."
+
+#: src\lib.rs
+msgid "Series finale"
+msgstr "Финал сериала"
+
+#: src\lib.rs
+msgid "Season finale"
+msgstr "Финал сезона"
+
+#: src\lib.rs
+msgid "Midseason finale"
+msgstr "Финал первой части сезона"
+
+#: src\lib.rs
+msgid "Series premiere"
+msgstr "Премьера сериала"
+
+#: src\lib.rs
+msgid "Season premiere"
+msgstr "Премьера сезона"
+
+#. a download that has finished and is being added to the library.
+#: src\lib.rs
+msgid "Arriving"
+msgstr "Скоро"
+
+#. a download someone paused.
+#: src\lib.rs
+msgid "Paused"
+msgstr "Приостановлено"
+
+#. a download that has not started yet.
+#: src\lib.rs
+msgid "Waiting"
+msgstr "Ожидание"
+
+#. a download that failed or needs someone to look at it.
+#: src\lib.rs
+msgid "Stuck"
+msgstr "Загрузка зависла"
+
+#. a download in progress.
+#: src\lib.rs
+msgid "Downloading"
+msgstr "Загрузка"
+
+#: src\lib.rs
+msgid "Yesterday"
+msgstr "Вчера"
+
+#: src\lib.rs
+msgid "Today"
+msgstr "Сегодня"
+
+#: src\lib.rs
+msgid "Tomorrow"
+msgstr "Завтра"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "January"
+msgstr "Январь"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "February"
+msgstr "Февраль"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "March"
+msgstr "Март"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "April"
+msgstr "Апрель"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "May"
+msgstr "Май"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "June"
+msgstr "Июнь"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "July"
+msgstr "Июль"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "August"
+msgstr "Август"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "September"
+msgstr "Сентябрь"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "October"
+msgstr "Октябрь"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "November"
+msgstr "Ноябрь"
+
+#. a month's name as written in a date such as 16 November.
+#: src\lib.rs
+msgid "December"
+msgstr "Декабрь"
+
+#. a weekday's name on its own, as at the start of a line.
+#: src\lib.rs
+msgid "Sunday"
+msgstr "Воскресенье"
+
+#. a weekday's name on its own, as at the start of a line.
+#: src\lib.rs
+msgid "Monday"
+msgstr "Понедельник"
+
+#. a weekday's name on its own, as at the start of a line.
+#: src\lib.rs
+msgid "Tuesday"
+msgstr "Вторник"
+
+#. a weekday's name on its own, as at the start of a line.
+#: src\lib.rs
+msgid "Wednesday"
+msgstr "Среда"
+
+#. a weekday's name on its own, as at the start of a line.
+#: src\lib.rs
+msgid "Thursday"
+msgstr "Четверг"
+
+#. a weekday's name on its own, as at the start of a line.
+#: src\lib.rs
+msgid "Friday"
+msgstr "Пятница"
+
+#. a weekday's name on its own, as at the start of a line.
+#: src\lib.rs
+msgid "Saturday"
+msgstr "Суббота"
+
+#: src\lib.rs
+msgctxt "inside a sentence"
+msgid "Sunday"
+msgstr "Воскресенье"
+
+#: src\lib.rs
+msgctxt "inside a sentence"
+msgid "Monday"
+msgstr "Понедельник"
+
+#: src\lib.rs
+msgctxt "inside a sentence"
+msgid "Tuesday"
+msgstr "Вторник"
+
+#: src\lib.rs
+msgctxt "inside a sentence"
+msgid "Wednesday"
+msgstr "Среда"
+
+#: src\lib.rs
+msgctxt "inside a sentence"
+msgid "Thursday"
+msgstr "Четверг"
+
+#: src\lib.rs
+msgctxt "inside a sentence"
+msgid "Friday"
+msgstr "Пятница"
+
+#: src\lib.rs
+msgctxt "inside a sentence"
+msgid "Saturday"
+msgstr "Суббота"
+
+#. a date without its year, as in 16 November.
+#: src\lib.rs
+msgid "{day} {month}"
+msgstr "{day} {month}"
+
+#: src\lib.rs
+msgid "Out on digital yesterday"
+msgstr "Вчера в цифровом формате"
+
+#: src\lib.rs
+msgid "Out on digital today"
+msgstr "Сегодня в цифровом формате"
+
+#: src\lib.rs
+msgid "Out on digital tomorrow"
+msgstr "Цифровое завтра"
+
+#: src\lib.rs
+msgid "Out on digital {weekday}"
+msgstr "Вышел в цифровом формате {weekday}"
+
+#. {date} is a day and month, such as 16 November.
+#: src\lib.rs
+msgid "Out on digital {date}"
+msgstr "Вышел в цифровом формате {date}"
+
+#: src\lib.rs
+msgid "On disc yesterday"
+msgstr "Вчера на диске"
+
+#: src\lib.rs
+msgid "On disc today"
+msgstr "Сегодня на дисках"
+
+#: src\lib.rs
+msgid "On disc tomorrow"
+msgstr "Завтра на дисках"
+
+#: src\lib.rs
+msgid "On disc {weekday}"
+msgstr "Диск {weekday}"
+
+#. {date} is a day and month, such as 16 November.
+#: src\lib.rs
+msgid "On disc {date}"
+msgstr "Диск {date}"
+
+#: src\lib.rs
+msgid "In cinemas yesterday"
+msgstr "В кинотеатрах вчера"
+
+#: src\lib.rs
+msgid "In cinemas today"
+msgstr "Сегодня в кино"
+
+#: src\lib.rs
+msgid "In cinemas tomorrow"
+msgstr "Завтра в кинотеатрах"
+
+#: src\lib.rs
+msgid "In cinemas {weekday}"
+msgstr "В кинотеатрах {weekday}"
+
+#. {date} is a day and month, such as 16 November.
+#: src\lib.rs
+msgid "In cinemas {date}"
+msgstr "В кинотеатрах {date}"
+
+#: src\lib.rs
+msgid "Ready to watch"
+msgstr "Можно смотреть"
+
+#: src\lib.rs
+msgid "Aired yesterday"
+msgstr "Вчера в эфире"
+
+#: src\lib.rs
+msgid "{n} episode"
+msgid_plural "{n} episodes"
+msgstr[0] "{n} серия"
+msgstr[1] "{n} серии"
+msgstr[2] "{n} серий"
+
+#. {when} is when an episode airs, such as Tomorrow, Wednesday or 16 November. {about} is the episode's title, its occasion such as Season finale, or a count such as 3 episodes.
+#: src\lib.rs
+msgid "{when}, {about}"
+msgstr "{when}, {about}"
+
+#. {state} is where a download is, such as Downloading or Paused. {about} is the episode's title or a count such as 2 episodes.
+#: src\lib.rs
+msgid "{state}, {about}"
+msgstr "{state}, {about}"
+
+#: src\lib.rs
+msgid "{n} new episode"
+msgid_plural "{n} new episodes"
+msgstr[0] "{n} новая серия"
+msgstr[1] "{n} новые серии"
+msgstr[2] "{n} новых серий"

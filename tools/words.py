@@ -49,6 +49,7 @@ ANDROID_QUANTITIES = {
     "fr": ["one", "many", "other"],
     "it": ["one", "many", "other"],
     "pt": ["one", "many", "other"],
+    "ru": ["one", "few", "many", "other"],
     "pl": ["one", "few", "many", "other"],
     "cs": ["one", "few", "many", "other"],
     "ro": ["one", "few", "other"],

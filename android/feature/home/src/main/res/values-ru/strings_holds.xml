@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="holds_buttons_about">Назначьте кнопке другое действие. ОК — открыть «Кнопки пульта».</string>
+    <string name="holds_value_changed">Изменено</string>
+    <string name="holds_value_stopped">Остановлено</string>
+    <string name="holds_home_lost">Lounge перестал быть главным экраном. Такое бывает после обновления.</string>
+    <string name="holds_home_back_on">Снова включено: %1$s. После обновления кнопка «Домой» может открывать этот экран.</string>
+    <string name="holds_buttons_stalled">После обновления Android показывает, что «Нажатия кнопок» включены, но служба не запущена.</string>
+    <string name="holds_buttons_off">Android отключил службу «Нажатия кнопок». Теперь у кнопок исходные действия.</string>
+    <string name="holds_power_lost">Подключение для расширенной настройки потеряно. Без него детский режим не может блокировать другие приложения.</string>
+    <string name="holds_ok_power_setup_mends">ОК — исправить через расширенную настройку.</string>
+    <string name="holds_ok_mends">Нажмите ОК, чтобы снова включить.</string>
+    <string name="holds_ok_shows_how">ОК — показать инструкцию для этого телевизора.</string>
+    <string name="holds_ok_accessibility_again">ОК — открыть специальные возможности. Выключите и снова включите службу «Кнопки пульта Lounge».</string>
+    <string name="holds_ok_accessibility">ОК — открыть специальные возможности для повторного включения.</string>
+    <string name="holds_ok_power_setup">Нажмите ОК для расширенной настройки.</string>
+    <string name="holds_home_choose">Выберите Lounge главным экраном и нажмите «Назад».</string>
+    <string name="holds_home_mended">Lounge снова выбран главным экраном</string>
+    <string name="holds_buttons_mended">Служба нажатий снова работает</string>
+    <string name="holds_buttons_not_mended">Не удалось запустить службу нажатий. Проверьте специальные возможности в настройках ТВ.</string>
+    <string name="holds_home_back_off">Другой главный экран снова отключён</string>
+    <string name="holds_home_not_mended">Не удалось вернуть Lounge на главный экран. Подробности в разделе «Расширенная настройка».</string>
+    <string name="holds_home_back_not_off">Не удалось снова отключить другой главный экран.</string>
+</resources>

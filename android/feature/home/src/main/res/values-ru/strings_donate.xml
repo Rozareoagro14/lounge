@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="donate_title">Поддержать Lounge</string>
+    <string name="donate_headline">Бесплатно. Без рекламы и слежки.</string>
+    <string name="donate_one_thing">Это единственная просьба Lounge.</string>
+    <plurals name="donate_had_weeks">
+        <item quantity="one">Lounge на этом телевизоре уже %1$d неделю.</item>
+        <item quantity="few">Lounge на этом телевизоре уже %1$d недели.</item>
+        <item quantity="many">Lounge на этом телевизоре уже %1$d недель.</item>
+        <item quantity="other">Lounge на этом телевизоре уже %1$d недель.</item>
+    </plurals>
+    <plurals name="donate_had_months">
+        <item quantity="one">Lounge на этом телевизоре уже %1$d месяц.</item>
+        <item quantity="few">Lounge на этом телевизоре уже %1$d месяца.</item>
+        <item quantity="many">Lounge на этом телевизоре уже %1$d месяцев.</item>
+        <item quantity="other">Lounge на этом телевизоре уже %1$d месяцев.</item>
+    </plurals>
+    <string name="donate_had_over_a_year">Вы пользуетесь Lounge на этом телевизоре больше года.</string>
+    <plurals name="donate_had_over_years">
+        <item quantity="one">Lounge на этом телевизоре больше %1$d года.</item>
+        <item quantity="few">Lounge на этом телевизоре больше %1$d лет.</item>
+        <item quantity="many">Lounge на этом телевизоре больше %1$d лет.</item>
+        <item quantity="other">Lounge на этом телевизоре больше %1$d лет.</item>
+    </plurals>
+    <string name="donate_ask">Если вам нравится Lounge, поддержите проект любой суммой. Даже стоимость чашки кофе поможет развитию.</string>
+    <string name="donate_how">Это займёт около минуты на телефоне. Все средства получит автор. Возможности Lounge не зависят от пожертвования.</string>
+    <string name="donate_thank_you">С благодарностью от</string>
+    <string name="donate_point_camera">Наведите сюда камеру телефона</string>
+    <string name="donate_give_with">Способ поддержки</string>
+    <string name="donate_note_paypal">Отсканируйте камерой телефона.\nСумму выбираете вы.</string>
+    <string name="donate_note_coin">Отсканируйте в приложении кошелька.\nОтправляйте на этот адрес только %1$s.</string>
+    <string name="donate_code_description">Код для перевода через %1$s получателю %2$s</string>
+</resources>

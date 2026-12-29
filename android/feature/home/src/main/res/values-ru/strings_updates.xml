@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="updates_word_checking">Проверка…</string>
+    <string name="updates_word_available">Доступна версия %1$s</string>
+    <string name="updates_word_downloading">Загрузка…</string>
+    <string name="updates_word_ready">Версия %1$s готова</string>
+    <string name="updates_word_installing">Установка…</string>
+    <string name="updates_word_problem">Ошибка</string>
+    <string name="updates_word_up_to_date">Установлена последняя версия</string>
+    <string name="updates_word_manual">Вручную</string>
+    <string name="updates_title">Обновления</string>
+    <string name="updates_not_checked">Ещё не проверяли</string>
+    <string name="updates_checked_ago">Последняя проверка: %1$s</string>
+    <string name="updates_checked_never">Проверок ещё не было</string>
+    <string name="updates_press_to_check">Нажмите для проверки</string>
+    <string name="updates_new_versions">Новые версии</string>
+    <string name="updates_mode_install">Устанавливать автоматически</string>
+    <string name="updates_mode_tell">Сначала уведомлять</string>
+    <string name="updates_get">Получить Lounge %1$s</string>
+    <string name="updates_download">Скачать</string>
+    <string name="updates_downloading">Загрузка Lounge %1$s</string>
+    <string name="updates_percent">%1$d %%</string>
+    <string name="updates_install">Установить Lounge %1$s</string>
+    <string name="updates_confirm">Подтвердить</string>
+    <string name="updates_now">Сейчас</string>
+    <string name="updates_installing">Установка Lounge %1$s…</string>
+    <string name="updates_allow_install">Разрешить Lounge устанавливать обновления</string>
+    <string name="updates_install_hint">ОК — открыть список Android. Включите Lounge и нажмите «Назад»</string>
+    <string name="updates_closes_hint">Во время обновления Lounge закроется. Если через минуту приложение не откроется, запустите его снова.</string>
+    <string name="updates_whats_new">Что нового в версии %1$s</string>
+    <string name="updates_how_silent">Lounge проверяет выпуски на GitHub дважды в день. Обновления устанавливаются автоматически, обычно после выключения ТВ. Настройки сохраняются.</string>
+    <string name="updates_how_power_setup">Lounge проверяет GitHub дважды в день. Расширенная настройка устанавливает обновления без подтверждения, обычно после выключения ТВ.</string>
+    <string name="updates_how_confirm">Lounge проверяет GitHub дважды в день. Android попросит подтвердить обновление. Если Play Защита не знает разработчика, выберите «Подробнее» → «Всё равно установить». В дальнейшем установка будет автоматической.</string>
+    <string name="updates_how_needs_permission">Lounge проверяет GitHub дважды в день. Разрешите установку в настройках ТВ: «Приложения» → «Специальный доступ» → «Установка неизвестных приложений» или подключите расширенную настройку.</string>
+    <string name="updates_how_tell">Lounge дважды в день проверяет GitHub и сообщает о новых версиях на главном экране. Загрузка и установка — только по вашему запросу.</string>
+    <string name="updates_how_off">Для проверки обновлений нажмите первую строку. Загрузка и установка — только по вашему запросу.</string>
+    <string name="updates_how_confirm_short">Android запросит подтверждение. Если Play Защита не знает разработчика, выберите «Подробнее» → «Всё равно установить».</string>
+</resources>
