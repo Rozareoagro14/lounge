@@ -1,6 +1,6 @@
 # Lounge RU 1.2.0 — тестовая сборка
 
-> Статус ветки: подготовлена для импорта проверенного патча. Русская локализация ещё не перенесена в эту ветку; APK здесь не опубликован.
+> Статус ветки: исходный код проверенного патча импортирован (95 файлов). APK здесь не опубликован; повторная сборка после импорта не проводилась.
 
 Основа: [Lounge v1.2.0](https://github.com/Gingerbreadfork/lounge/tree/b0bc4b745c4bf5e2bfa09c1f2b8f83589700d970). Лицензия MIT, copyright (c) 2026 gingerbreadfork.
 
@@ -21,4 +21,4 @@
 
 ## English
 
-Russian localization test build based on upstream v1.2.0. This branch currently records the verified build inventory; the localization patch and APK have not yet been imported. Upstream contribution should contain localization only, without test-package isolation changes.
+Russian localization test build based on upstream v1.2.0. The localization patch has been imported (95 files); the APK has not been published and the imported source has not yet been rebuilt. Upstream contribution should contain localization only, without test-package isolation changes.
